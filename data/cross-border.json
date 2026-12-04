@@ -1,32 +1,32 @@
 {
-  "timestamp": 1796264100,
-  "date": "2026-12-03T02:15:00.000Z",
-  "netExportMW": -675,
-  "isNetExporter": false,
+  "timestamp": 1796364000,
+  "date": "2026-12-04T06:00:00.000Z",
+  "netExportMW": 802,
+  "isNetExporter": true,
   "neighbors": [
     {
       "country": "Czech Republic",
-      "flowMW": -2129,
+      "flowMW": -916,
       "isExport": false
     },
     {
       "country": "Germany",
-      "flowMW": -209,
-      "isExport": false
+      "flowMW": 719,
+      "isExport": true
     },
     {
       "country": "Hungary",
-      "flowMW": 894,
+      "flowMW": 658,
       "isExport": true
     },
     {
       "country": "Italy",
-      "flowMW": 171,
-      "isExport": true
+      "flowMW": -31,
+      "isExport": false
     },
     {
       "country": "Slovenia",
-      "flowMW": 597,
+      "flowMW": 373,
       "isExport": true
     },
     {
