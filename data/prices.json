@@ -1,321 +1,15 @@
 {
   "unit": "EUR / MWh",
-  "currentPrice": 312.4,
-  "currentSlotStart": 1796456700,
+  "currentPrice": 286.93,
+  "currentSlotStart": 1796502600,
   "resolutionMinutes": 15,
-  "avg24h": 451.31,
+  "avg24h": 315.46,
   "min24h": 242.49,
-  "max24h": 1000.99,
+  "max24h": 393.67,
   "negativePriceHours24h": 0,
-  "nextDayAvg": null,
-  "dataUntil": 1796510700,
+  "nextDayAvg": 287.91,
+  "dataUntil": 1796597100,
   "series": [
-    {
-      "timestamp": 1796371200,
-      "time": "04.12. 09:00",
-      "price": 665.09,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796372100,
-      "time": "04.12. 09:15",
-      "price": 638.26,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796373000,
-      "time": "04.12. 09:30",
-      "price": 621.8,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796373900,
-      "time": "04.12. 09:45",
-      "price": 648.67,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796374800,
-      "time": "04.12. 10:00",
-      "price": 627.76,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796375700,
-      "time": "04.12. 10:15",
-      "price": 654.18,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796376600,
-      "time": "04.12. 10:30",
-      "price": 585.38,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796377500,
-      "time": "04.12. 10:45",
-      "price": 599.89,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796378400,
-      "time": "04.12. 11:00",
-      "price": 562.37,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796379300,
-      "time": "04.12. 11:15",
-      "price": 556.57,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796380200,
-      "time": "04.12. 11:30",
-      "price": 552.53,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796381100,
-      "time": "04.12. 11:45",
-      "price": 540.54,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796382000,
-      "time": "04.12. 12:00",
-      "price": 516.02,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796382900,
-      "time": "04.12. 12:15",
-      "price": 490.61,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796383800,
-      "time": "04.12. 12:30",
-      "price": 503.46,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796384700,
-      "time": "04.12. 12:45",
-      "price": 523.09,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796385600,
-      "time": "04.12. 13:00",
-      "price": 540.92,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796386500,
-      "time": "04.12. 13:15",
-      "price": 536.14,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796387400,
-      "time": "04.12. 13:30",
-      "price": 556.61,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796388300,
-      "time": "04.12. 13:45",
-      "price": 542,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796389200,
-      "time": "04.12. 14:00",
-      "price": 542.5,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796390100,
-      "time": "04.12. 14:15",
-      "price": 551.02,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796391000,
-      "time": "04.12. 14:30",
-      "price": 593.34,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796391900,
-      "time": "04.12. 14:45",
-      "price": 613.87,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796392800,
-      "time": "04.12. 15:00",
-      "price": 613.13,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796393700,
-      "time": "04.12. 15:15",
-      "price": 638.41,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796394600,
-      "time": "04.12. 15:30",
-      "price": 639.09,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796395500,
-      "time": "04.12. 15:45",
-      "price": 662.85,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796396400,
-      "time": "04.12. 16:00",
-      "price": 653.18,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796397300,
-      "time": "04.12. 16:15",
-      "price": 684.57,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796398200,
-      "time": "04.12. 16:30",
-      "price": 632.86,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796399100,
-      "time": "04.12. 16:45",
-      "price": 690.38,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796400000,
-      "time": "04.12. 17:00",
-      "price": 1000.99,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796400900,
-      "time": "04.12. 17:15",
-      "price": 845.01,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796401800,
-      "time": "04.12. 17:30",
-      "price": 792.9,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796402700,
-      "time": "04.12. 17:45",
-      "price": 688.31,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796403600,
-      "time": "04.12. 18:00",
-      "price": 847.75,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796404500,
-      "time": "04.12. 18:15",
-      "price": 705.96,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796405400,
-      "time": "04.12. 18:30",
-      "price": 738.35,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796406300,
-      "time": "04.12. 18:45",
-      "price": 663.34,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796407200,
-      "time": "04.12. 19:00",
-      "price": 727.36,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796408100,
-      "time": "04.12. 19:15",
-      "price": 649.51,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796409000,
-      "time": "04.12. 19:30",
-      "price": 598.9,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796409900,
-      "time": "04.12. 19:45",
-      "price": 525.38,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796410800,
-      "time": "04.12. 20:00",
-      "price": 588.72,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796411700,
-      "time": "04.12. 20:15",
-      "price": 517.1,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796412600,
-      "time": "04.12. 20:30",
-      "price": 410.6,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796413500,
-      "time": "04.12. 20:45",
-      "price": 363.53,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796414400,
-      "time": "04.12. 21:00",
-      "price": 370,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796415300,
-      "time": "04.12. 21:15",
-      "price": 352.81,
-      "isFuture": false
-    },
-    {
-      "timestamp": 1796416200,
-      "time": "04.12. 21:30",
-      "price": 334.07,
-      "isFuture": false
-    },
     {
       "timestamp": 1796417100,
       "time": "04.12. 21:45",
@@ -590,307 +284,307 @@
       "timestamp": 1796457600,
       "time": "05.12. 09:00",
       "price": 327.26,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796458500,
       "time": "05.12. 09:15",
       "price": 325.82,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796459400,
       "time": "05.12. 09:30",
       "price": 329.93,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796460300,
       "time": "05.12. 09:45",
       "price": 321.99,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796461200,
       "time": "05.12. 10:00",
       "price": 342.93,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796462100,
       "time": "05.12. 10:15",
       "price": 337.34,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796463000,
       "time": "05.12. 10:30",
       "price": 342.95,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796463900,
       "time": "05.12. 10:45",
       "price": 342.96,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796464800,
       "time": "05.12. 11:00",
       "price": 342.97,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796465700,
       "time": "05.12. 11:15",
       "price": 342.99,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796466600,
       "time": "05.12. 11:30",
       "price": 342.95,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796467500,
       "time": "05.12. 11:45",
       "price": 337.13,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796468400,
       "time": "05.12. 12:00",
       "price": 351.94,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796469300,
       "time": "05.12. 12:15",
       "price": 351.91,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796470200,
       "time": "05.12. 12:30",
       "price": 344.88,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796471100,
       "time": "05.12. 12:45",
       "price": 342.98,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796472000,
       "time": "05.12. 13:00",
       "price": 342.92,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796472900,
       "time": "05.12. 13:15",
       "price": 342.97,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796473800,
       "time": "05.12. 13:30",
       "price": 351.93,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796474700,
       "time": "05.12. 13:45",
       "price": 351.98,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796475600,
       "time": "05.12. 14:00",
       "price": 351.91,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796476500,
       "time": "05.12. 14:15",
       "price": 351.99,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796477400,
       "time": "05.12. 14:30",
       "price": 369.92,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796478300,
       "time": "05.12. 14:45",
       "price": 382,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796479200,
       "time": "05.12. 15:00",
       "price": 358.2,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796480100,
       "time": "05.12. 15:15",
       "price": 370.34,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796481000,
       "time": "05.12. 15:30",
       "price": 393.47,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796481900,
       "time": "05.12. 15:45",
       "price": 393.67,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796482800,
       "time": "05.12. 16:00",
       "price": 369.97,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796483700,
       "time": "05.12. 16:15",
       "price": 377.89,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796484600,
       "time": "05.12. 16:30",
       "price": 381.77,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796485500,
       "time": "05.12. 16:45",
       "price": 386.26,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796486400,
       "time": "05.12. 17:00",
       "price": 369.91,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796487300,
       "time": "05.12. 17:15",
       "price": 351.96,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796488200,
       "time": "05.12. 17:30",
       "price": 350.46,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796489100,
       "time": "05.12. 17:45",
       "price": 343,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796490000,
       "time": "05.12. 18:00",
       "price": 342.91,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796490900,
       "time": "05.12. 18:15",
       "price": 342.92,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796491800,
       "time": "05.12. 18:30",
       "price": 331.56,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796492700,
       "time": "05.12. 18:45",
       "price": 330.01,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796493600,
       "time": "05.12. 19:00",
       "price": 334.86,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796494500,
       "time": "05.12. 19:15",
       "price": 325.15,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796495400,
       "time": "05.12. 19:30",
       "price": 314.49,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796496300,
       "time": "05.12. 19:45",
       "price": 321.83,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796497200,
       "time": "05.12. 20:00",
       "price": 342.99,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796498100,
       "time": "05.12. 20:15",
       "price": 342.97,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796499000,
       "time": "05.12. 20:30",
       "price": 342.91,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796499900,
       "time": "05.12. 20:45",
       "price": 305.62,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796500800,
       "time": "05.12. 21:00",
       "price": 342.97,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796501700,
       "time": "05.12. 21:15",
       "price": 326.57,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796502600,
       "time": "05.12. 21:30",
       "price": 286.93,
-      "isFuture": true
+      "isFuture": false
     },
     {
       "timestamp": 1796503500,
@@ -944,6 +638,582 @@
       "timestamp": 1796510700,
       "time": "05.12. 23:45",
       "price": 231.85,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796511600,
+      "time": "06.12. 00:00",
+      "price": 247.43,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796512500,
+      "time": "06.12. 00:15",
+      "price": 240.63,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796513400,
+      "time": "06.12. 00:30",
+      "price": 238.21,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796514300,
+      "time": "06.12. 00:45",
+      "price": 233.91,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796515200,
+      "time": "06.12. 01:00",
+      "price": 239.49,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796516100,
+      "time": "06.12. 01:15",
+      "price": 232.89,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796517000,
+      "time": "06.12. 01:30",
+      "price": 230.46,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796517900,
+      "time": "06.12. 01:45",
+      "price": 223.52,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796518800,
+      "time": "06.12. 02:00",
+      "price": 231.87,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796519700,
+      "time": "06.12. 02:15",
+      "price": 226.04,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796520600,
+      "time": "06.12. 02:30",
+      "price": 221.49,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796521500,
+      "time": "06.12. 02:45",
+      "price": 219.8,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796522400,
+      "time": "06.12. 03:00",
+      "price": 216.82,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796523300,
+      "time": "06.12. 03:15",
+      "price": 215.59,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796524200,
+      "time": "06.12. 03:30",
+      "price": 215.03,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796525100,
+      "time": "06.12. 03:45",
+      "price": 220.89,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796526000,
+      "time": "06.12. 04:00",
+      "price": 227.83,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796526900,
+      "time": "06.12. 04:15",
+      "price": 227.15,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796527800,
+      "time": "06.12. 04:30",
+      "price": 225.9,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796528700,
+      "time": "06.12. 04:45",
+      "price": 231.23,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796529600,
+      "time": "06.12. 05:00",
+      "price": 229.4,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796530500,
+      "time": "06.12. 05:15",
+      "price": 246.93,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796531400,
+      "time": "06.12. 05:30",
+      "price": 250.49,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796532300,
+      "time": "06.12. 05:45",
+      "price": 231.85,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796533200,
+      "time": "06.12. 06:00",
+      "price": 280.95,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796534100,
+      "time": "06.12. 06:15",
+      "price": 256.86,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796535000,
+      "time": "06.12. 06:30",
+      "price": 238.44,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796535900,
+      "time": "06.12. 06:45",
+      "price": 243.96,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796536800,
+      "time": "06.12. 07:00",
+      "price": 268.99,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796537700,
+      "time": "06.12. 07:15",
+      "price": 251.9,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796538600,
+      "time": "06.12. 07:30",
+      "price": 248.23,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796539500,
+      "time": "06.12. 07:45",
+      "price": 264.33,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796540400,
+      "time": "06.12. 08:00",
+      "price": 248.49,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796541300,
+      "time": "06.12. 08:15",
+      "price": 257.54,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796542200,
+      "time": "06.12. 08:30",
+      "price": 277.11,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796543100,
+      "time": "06.12. 08:45",
+      "price": 296.96,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796544000,
+      "time": "06.12. 09:00",
+      "price": 280.97,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796544900,
+      "time": "06.12. 09:15",
+      "price": 290.65,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796545800,
+      "time": "06.12. 09:30",
+      "price": 307.16,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796546700,
+      "time": "06.12. 09:45",
+      "price": 305.31,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796547600,
+      "time": "06.12. 10:00",
+      "price": 282.77,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796548500,
+      "time": "06.12. 10:15",
+      "price": 296.97,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796549400,
+      "time": "06.12. 10:30",
+      "price": 307.23,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796550300,
+      "time": "06.12. 10:45",
+      "price": 297.25,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796551200,
+      "time": "06.12. 11:00",
+      "price": 292.4,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796552100,
+      "time": "06.12. 11:15",
+      "price": 298.3,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796553000,
+      "time": "06.12. 11:30",
+      "price": 302.02,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796553900,
+      "time": "06.12. 11:45",
+      "price": 291.36,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796554800,
+      "time": "06.12. 12:00",
+      "price": 296.22,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796555700,
+      "time": "06.12. 12:15",
+      "price": 276.25,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796556600,
+      "time": "06.12. 12:30",
+      "price": 278.58,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796557500,
+      "time": "06.12. 12:45",
+      "price": 287.23,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796558400,
+      "time": "06.12. 13:00",
+      "price": 268.2,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796559300,
+      "time": "06.12. 13:15",
+      "price": 280.13,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796560200,
+      "time": "06.12. 13:30",
+      "price": 305.38,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796561100,
+      "time": "06.12. 13:45",
+      "price": 330.64,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796562000,
+      "time": "06.12. 14:00",
+      "price": 258.91,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796562900,
+      "time": "06.12. 14:15",
+      "price": 289.58,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796563800,
+      "time": "06.12. 14:30",
+      "price": 316.52,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796564700,
+      "time": "06.12. 14:45",
+      "price": 331.31,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796565600,
+      "time": "06.12. 15:00",
+      "price": 328.81,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796566500,
+      "time": "06.12. 15:15",
+      "price": 342.92,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796567400,
+      "time": "06.12. 15:30",
+      "price": 353.13,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796568300,
+      "time": "06.12. 15:45",
+      "price": 366.96,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796569200,
+      "time": "06.12. 16:00",
+      "price": 365.15,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796570100,
+      "time": "06.12. 16:15",
+      "price": 366.55,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796571000,
+      "time": "06.12. 16:30",
+      "price": 360.75,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796571900,
+      "time": "06.12. 16:45",
+      "price": 363.2,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796572800,
+      "time": "06.12. 17:00",
+      "price": 354.46,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796573700,
+      "time": "06.12. 17:15",
+      "price": 351.98,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796574600,
+      "time": "06.12. 17:30",
+      "price": 342.9,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796575500,
+      "time": "06.12. 17:45",
+      "price": 342.66,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796576400,
+      "time": "06.12. 18:00",
+      "price": 325.9,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796577300,
+      "time": "06.12. 18:15",
+      "price": 324.75,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796578200,
+      "time": "06.12. 18:30",
+      "price": 323.77,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796579100,
+      "time": "06.12. 18:45",
+      "price": 323.15,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796580000,
+      "time": "06.12. 19:00",
+      "price": 351.95,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796580900,
+      "time": "06.12. 19:15",
+      "price": 342.97,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796581800,
+      "time": "06.12. 19:30",
+      "price": 342.96,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796582700,
+      "time": "06.12. 19:45",
+      "price": 362.12,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796583600,
+      "time": "06.12. 20:00",
+      "price": 369.95,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796584500,
+      "time": "06.12. 20:15",
+      "price": 366.95,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796585400,
+      "time": "06.12. 20:30",
+      "price": 351.94,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796586300,
+      "time": "06.12. 20:45",
+      "price": 343,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796587200,
+      "time": "06.12. 21:00",
+      "price": 342.98,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796588100,
+      "time": "06.12. 21:15",
+      "price": 342.92,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796589000,
+      "time": "06.12. 21:30",
+      "price": 299.44,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796589900,
+      "time": "06.12. 21:45",
+      "price": 283.25,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796590800,
+      "time": "06.12. 22:00",
+      "price": 342.94,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796591700,
+      "time": "06.12. 22:15",
+      "price": 317.47,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796592600,
+      "time": "06.12. 22:30",
+      "price": 271.91,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796593500,
+      "time": "06.12. 22:45",
+      "price": 260,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796594400,
+      "time": "06.12. 23:00",
+      "price": 305.06,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796595300,
+      "time": "06.12. 23:15",
+      "price": 269.91,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796596200,
+      "time": "06.12. 23:30",
+      "price": 256.06,
+      "isFuture": true
+    },
+    {
+      "timestamp": 1796597100,
+      "time": "06.12. 23:45",
+      "price": 248.96,
       "isFuture": true
     }
   ]
