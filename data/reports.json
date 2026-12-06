@@ -3,28 +3,28 @@
     "id": "report-2026-kw49",
     "weekNumber": 49,
     "year": 2026,
-    "title": "Wochenbericht KW 49/2026: Wasserkraft 449 GWh, Spotpreis Ø 321,58 €/MWh",
-    "dateGenerated": "2026-12-05",
-    "executiveSummary": "Im Zeitraum 28.11.2026–04.12.2026 erzeugten Österreichs Wasserkraftwerke 448,9 GWh – davon 235,9 GWh aus Laufwasserkraft und 213 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 51 %. Der Day-Ahead-Preis lag im Schnitt bei 321,58 €/MWh (Spanne 170,60 bis 1 000,99 €/MWh). Österreich war in Summe Netto-Importeur (312,5 GWh). Gegenüber dem Vorbericht: Wasserkraft +2 %, Spotpreis-Durchschnitt +25 %.",
+    "title": "Wochenbericht KW 49/2026: Wasserkraft 470 GWh, Spotpreis Ø 335,39 €/MWh",
+    "dateGenerated": "2026-12-06",
+    "executiveSummary": "Im Zeitraum 29.11.2026–05.12.2026 erzeugten Österreichs Wasserkraftwerke 470,1 GWh – davon 241,6 GWh aus Laufwasserkraft und 228,5 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 49 %. Der Day-Ahead-Preis lag im Schnitt bei 335,39 €/MWh (Spanne 170,60 bis 1 000,99 €/MWh). Österreich war in Summe Netto-Importeur (301,8 GWh). Gegenüber dem Vorbericht: Wasserkraft +7 %, Spotpreis-Durchschnitt +31 %.",
     "austriaHighlights": [
-      "Laufwasserkraft: 235,9 GWh, Tageswerte zwischen 24,7 GWh (29.11.2026) und 42,4 GWh (04.12.2026).",
+      "Laufwasserkraft: 241,6 GWh, Tageswerte zwischen 24,7 GWh (29.11.2026) und 40,1 GWh (04.12.2026).",
       "Spotmarkt: teuerster Tag 03.12.2026 (Ø 537,34 €/MWh), günstigster Tag 29.11.2026 (Ø 203,38 €/MWh).",
-      "Photovoltaik lieferte 32,4 GWh, Windkraft 182,5 GWh, Gaskraftwerke 361,7 GWh bei einem Verbrauch von 1 369,1 GWh.",
-      "Grenzflüsse aktuell: Saldo -1 831 MW (Netto-Import); größter Einzelfluss: Schweiz -1 576 MW (Import)."
+      "Photovoltaik lieferte 34,4 GWh, Windkraft 161,5 GWh, Gaskraftwerke 377,7 GWh bei einem Verbrauch von 1 384,6 GWh.",
+      "Grenzflüsse aktuell: Saldo -2 810 MW (Netto-Import); größter Einzelfluss: Tschechien -1 926 MW (Import)."
     ],
     "internationalHighlights": [
       "Fossile Energiekrise stärkt Preisvorteil von E-Autos und Wärmepumpen (energiezukunft, 04.12.2026)",
-      "Mehr Tempo beim Smart-Meter-Rollout (energiezukunft, 04.12.2026)",
+      "Energiegesetze-Ticker: Welches Vorhaben wie weit ist (ZFK – Zeitung für kommunale Wirtschaft, 03.12.2026)",
       "Konferenz Zukünftige Stromnetze: Kapazitäten sinnvoll nutzen, digitalisieren, vorsorgen (energiezukunft, 03.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Im Mittel 33,7 GWh pro Tag (≈ 1 404 MW). Zweite gegenüber erster Wochenhälfte: +40 % – steigende Wasserführung.",
-      "pumpspeicherStatus": "Turbinenbetrieb 213 GWh, Pumpbetrieb 49,1 GWh. Die Preisspanne von 830,39 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
-      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 235,9 GWh gegenüber 258,5 GWh im Vorbericht (-9 %).",
+      "laufkraftTrend": "Im Mittel 34,5 GWh pro Tag (≈ 1 438 MW). Zweite gegenüber erster Wochenhälfte: +23 % – steigende Wasserführung.",
+      "pumpspeicherStatus": "Turbinenbetrieb 228,5 GWh, Pumpbetrieb 43,9 GWh. Die Preisspanne von 830,39 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 241,6 GWh gegenüber 258,5 GWh im Vorbericht (-7 %).",
       "projektUpdates": [
-        "Verbund hilft Ukraine beim Neuaufbau der Wasserkraft (Wirtschaftsjournal, 04.12.2026)",
         "Verbund-Aktie: Verbund schließt MoU für ukrainische Wasserkraft (AD HOC NEWS, 04.12.2026)",
-        "Wasserkraft im Tief: Stromimporte kräftig gestiegen (Kurier, 03.12.2026)"
+        "Wasserkraft im Tief: Stromimporte kräftig gestiegen (Kurier, 03.12.2026)",
+        "Einbruch bei Wasserkraft: Stromimporte im Oktober kräftig gestiegen (Kleine Zeitung, 03.12.2026)"
       ]
     },
     "strategicTips": [
@@ -35,48 +35,48 @@
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 830,39 €/MWh und 49,1 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 830,39 €/MWh und 43,9 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Österreich war Netto-Importeur (312,5 GWh). Größter aktueller Fluss: Schweiz (-1 576 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Österreich war Netto-Importeur (301,8 GWh). Größter aktueller Fluss: Tschechien (-1 926 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-11-28",
-    "periodEnd": "2026-12-04",
-    "dataAsOf": "2026-12-05T05:30:00.000Z",
-    "generatedAt": "2026-12-05T07:50:00.333Z",
+    "periodStart": "2026-11-29",
+    "periodEnd": "2026-12-05",
+    "dataAsOf": "2026-12-06T05:30:00.000Z",
+    "generatedAt": "2026-12-06T07:37:26.635Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Wasserkraft gesamt (7 Tage)",
-        "value": "448,9 GWh"
+        "value": "470,1 GWh"
       },
       {
         "label": "Laufwasserkraft",
-        "value": "235,9 GWh"
+        "value": "241,6 GWh"
       },
       {
         "label": "Speicher- & Pumpspeicherturbinen",
-        "value": "213 GWh"
+        "value": "228,5 GWh"
       },
       {
         "label": "Pumpenergie (Speicherung)",
-        "value": "49,1 GWh"
+        "value": "43,9 GWh"
       },
       {
         "label": "Photovoltaik / Wind",
-        "value": "32,4 / 182,5 GWh"
+        "value": "34,4 / 161,5 GWh"
       },
       {
         "label": "Erneuerbaren-Anteil an der Erzeugung",
-        "value": "51 %"
+        "value": "49 %"
       },
       {
         "label": "Day-Ahead Ø (Min / Max)",
-        "value": "321,58 €/MWh (170,60 / 1 000,99)"
+        "value": "335,39 €/MWh (170,60 / 1 000,99)"
       },
       {
         "label": "Stunden mit Negativpreisen",
@@ -84,36 +84,54 @@
       },
       {
         "label": "Netto-Import (7 Tage)",
-        "value": "312,5 GWh"
+        "value": "301,8 GWh"
       },
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "1 403 MW (19 % der Last)"
+        "value": "1 187 MW (18 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "312,40 €/MWh"
+        "value": "277,11 €/MWh"
       }
     ],
     "totals": {
-      "laufkraftGWh": 235.9,
-      "speicherGWh": 213,
-      "pumpenGWh": 49.1,
-      "pvGWh": 32.4,
-      "windGWh": 182.5,
-      "biomasseGWh": 47.4,
-      "gasGWh": 361.7,
-      "loadGWh": 1369.1,
-      "renewableGWh": 556.4,
-      "totalGenerationGWh": 1093.2,
-      "renewableSharePercent": 51,
-      "priceAvg": 321.58,
+      "laufkraftGWh": 241.6,
+      "speicherGWh": 228.5,
+      "pumpenGWh": 43.9,
+      "pvGWh": 34.4,
+      "windGWh": 161.5,
+      "biomasseGWh": 47.6,
+      "gasGWh": 377.7,
+      "loadGWh": 1384.6,
+      "renewableGWh": 547.8,
+      "totalGenerationGWh": 1111.9,
+      "renewableSharePercent": 49,
+      "priceAvg": 335.39,
       "priceMin": 170.6,
       "priceMax": 1000.99,
       "negativePriceHours": 0,
-      "netExportGWh": -312.5
+      "netExportGWh": -301.8
     },
     "newsSources": [
+      {
+        "title": "Versorgungssicherheit als Treiber der Industrie",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWldYYk5HVUxoQVNzYUhPNWI2cjlRcXB4R19JNFUwUjRuMVctaDk3bHRzUXBQd2NVVFU0T1FIUGhYVmN1NFFHMlMzLXI4UnZCU0xfdnhzTUsydVc2MjdmS0JrSzJXSHF2Q3FXZ3Q5a01vbVY1ZWFKOUlnV05iNGJWRjFNRTRlaUw0Skk5VQ?oc=5",
+        "source": "DiePresse.com",
+        "pubDate": "2026-12-05"
+      },
+      {
+        "title": "VERBUND-Aktie: Jetzt ein Kauf! Höhere Energiepreise - Aktienanalyse",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGRmNHRwSGpDQTVmalQ1eDgwak5qNWVyZXpSYXRJZVFZNDlmUTU5dldBYkxBYVItT2NFWjBaTUpzMU1HMHJkdUJ2S1lEVDhrdHhHcG9PcnE5NXpYd0hwdDVyTkRhUFpMV1ZQRUQ4ZjQwTWE1UEhYNnRvWVF1NzVjRHZSb1BkMWx5THo1VW5lcDFMLVo2Tjl2VHhBN012N3JvY3BjbnNKMWtpMWc4?oc=5",
+        "source": "AktienCheck.de",
+        "pubDate": "2026-12-05"
+      },
+      {
+        "title": "VERBUND 9-Monatszahlen: EBITDA steigt um 15,0% auf 727,7 Mio. EUR - Aktiennews",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSEdwQW5OcnV6Q0JFNmc5TUpqWEZjaHFTWjloNHNQc09lczIxUDdGWHNQWXhkZUpQNFhySGVsS1lmdjQ4MG9CbV9VTDJmdG9Sb205NmNrd0ZJbC1ieVAtcEVORFk2M1ZrN2d1UUxBNUZqT2dUaGkyaTRGRm8tWGhCWWRyWEV6NHRwYThVRjBET2d4cGQ4VHZ4bEduaXZmOWdlWXVUUTdoSGUwckg3RGMtVGRESFlxbVJuZlFLaFJR?oc=5",
+        "source": "AktienCheck.de",
+        "pubDate": "2026-12-05"
+      },
       {
         "title": "Verbund-Aktie ATX Gewinner der Woche: Plus 3,9 % – Stromriese als sicherer Hafen",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbERjUHFpQTVCdmpnRU51YjdtNk5YMGNMM0YyX2JlcHN2WVZYcXZhVUtES2ppam5FdXgyR3FyR1V1emZCd0p0eDVBaWdPNnVBbENtR1dxTGVBeEFTMnNZU3h1NVJfUlhabHQ0R2Eyekc2d29ZSzcydWJ3dDFzTGdXdU01QmtsYWZnU3BlWXZTakNPbkFGSm5RbEU0b1UzTUJBTG1Rb3I1cno?oc=5",
@@ -121,45 +139,27 @@
         "pubDate": "2026-12-05"
       },
       {
+        "title": "VERBUND Jahresergebnis 2014: EBITDA sinkt um 492,6 Mio. EUR auf 808,8 Mio. EUR - Aktiennews",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0lfSHNYVjg0NVJNMlFCT3h1NGVMaDdubUg1WUdXd3BSeEVRVEFiQ1JnTXhVZHFBcTRNdWo0dU02Zk5wT3dfXzg2SW9TVFJCSHJubk01STFCYURNZW9KbHpDTFRuU2Juc3d0SUk2SG5jZjR5Z0MweHQzYWlWalVpNENGTXV6VGladHhjSE5WdTQ1b2FaNnU1WTVBdzJsS3BlQVBUYWJyYmF6SjR3TGh1cFJTWmZmUWdqQWR4WEJKcFl5S01PYkt6ZTBUb3o1TEE?oc=5",
+        "source": "AktienCheck.de",
+        "pubDate": "2026-12-05"
+      },
+      {
+        "title": "VERBUND: Positive Ergebnisentwicklung in 2015 - EBITDA steigt um 9,9% auf 888,7 Mio. EUR - Aktiennews",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjBYRXFzNy1nc2RSaTJLeDJ5REhBVjVaWjh5M2tFU29EbUtURmQ5TFcyZDFmYmN6VURKUzhZQ0pwSFlNSHdseEJBZXl2c2lrNDFyLWM2VWxnaGpNZzlfRXhJYWlyNktkeFFPeVMzV2J2VVd0OVhuMk0ycGhLNC1pQl9TcnZQb091Tk9MN2ZUellKNXRKRVdZLURtRjZxRFJENXRaeWV3aTZuQTBpWE05T3R2VXZaZThwM2NlZ3FlZ29SMC1WRnJaNG1uQzRIMFV5QjFJdHNB?oc=5",
+        "source": "AktienCheck.de",
+        "pubDate": "2026-12-05"
+      },
+      {
+        "title": "WM-Qualifikation: Das Duell Österreich gegen Schweiz im Liveticker",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNllMTGdqUnhoSFp6NXBIZXhDay1QRktRaEFGQk9DY1BhRklOcDNRX2RJSV9vYTR3a242bGctdHNEUGtqOFZLRFhOU0ZMamFtRzJlZkZZOXUtNUZfR3NUVVhIVGlyZG5JTGwtNWJHVC1UWWUzdkYwQVlwWm1pVnlOcnJsNy03cG1Gc3U0dkpPZWRvbU5paEM3SGhwVmFuU1Y3ZTRvZ051Z3dONDBBWm9UNjdjQkpZZw?oc=5",
+        "source": "Watson",
+        "pubDate": "2026-12-05"
+      },
+      {
         "title": "Verbund Aktie: Niedrigste Wasserführung seit 100 Jahren – was das Dürrejahr für Gewinn und Dividende des Stromriesen bedeutet ATX",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFNQYXJMeUp3Q2d6cHVnTFI1akVMVkVPLXd1WGtlaUp4LXc1V3V6UkltU3M2N1l4c05iN0kwTV9uRUtCTDhrRWdnYW1Bc2lQTkFLWGZPMXp5WDEyRUFjOHVWVFpBRWZyWjZmb3ladnMxb3Q5QjFoRi03MXE4Z2lmcGpXSGlJZ2R2Z3R5UUt5bm5iNHJHWi16MDFJd2dIdw?oc=5",
         "source": "AktienCheck.de",
-        "pubDate": "2026-12-04"
-      },
-      {
-        "title": "Verbund-Aktie ATX Gewinner des Tages: Plus 0,3 % auf 72,65 Euro – Versorger hält sich im Ausverkauf",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlZRNHBPc1lVQUhKcGxzVFJpdkV6SDVvaUF4WWJuaHFjbVgtczN1YVBMdFI3d1MxcG5CWlpXaDYwZTdQTXRXdUFDQWppb00zc1FtOTdrTUhYMHNCMkhPbzJScFlGeHZZU2RxUTFKaERPVjZxMHI2SE5nMUpYSUwtTUNUREpueVdncDNQUWxwcXFFamc0T0FxWkllYU1UeVdwUWIzWF9fT0tOSC1qWnhV?oc=5",
-        "source": "AktienCheck.de",
-        "pubDate": "2026-12-04"
-      },
-      {
-        "title": "Verbund hilft Ukraine beim Neuaufbau der Wasserkraft",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGZDSUx4b2VWaHRDTWxtQmRFZW9uSlJ5ZVpsWlVYM2FfN3lIYXU1amw3YkViRVZzN3p1NEtTbkhMVURmRHhHUm9jMFA2WldXU1dfV1phZV9qVEVHcHFDdEswaXNWYXFkc1NsUXlaNm8xUldqSGVvYjAtYTlNaWc1THQwZnhDNlFXb0U5YQ?oc=5",
-        "source": "Wirtschaftsjournal",
-        "pubDate": "2026-12-04"
-      },
-      {
-        "title": "Verbund-Aktie: Verbund schließt MoU für ukrainische Wasserkraft",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmZTYnQ1R0c3Vl9FOTQ2eU9Zc0VvVXFQQ1VWY3RoLXJYZndFWVpIUzdrR2diRnNVLU1KcmtEVzMtdnZOckdIOFRMeGlqcXl5djRqV3k0SVBYS3hVNTA4b2J2TFVWNmJXRFJndzMtSlRsbXh3LS1BUkprN3Z2UXFfSzVyT3ZhVVlJSjNiZ3NRQThIYV9kLVhLYllkZmx6ak9DVGRJdE5JZWlONHQxdTFjT05ERDRiOWV4dmFfYUVNZ1RPXzNsa2c?oc=5",
-        "source": "AD HOC NEWS",
-        "pubDate": "2026-12-04"
-      },
-      {
-        "title": "Erster Großtransformator erreicht das neue Umspannwerk Spannberg",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1czSzRDQzdxSWE1aUczeE44azBWUndjZ2hRVnVCWl9GclFKY08tYVhteXZnYXI0VXlfTzg4TnI0S3oxVGlvSkJoaDdwdFN4dGw1cGRvUjVnZThSUWpNQzJDV0NVSERKcUx3b0pVVTl1cTVWYUo2Vkpvd05ROHFBUHFPOG5KNHZEa243VTU1SnA4S3A2eVZr?oc=5",
-        "source": "Guten Tag Österreich",
-        "pubDate": "2026-12-04"
-      },
-      {
-        "title": "Strompreis: Anteile von Energie, Netz, Steuern und Umlagen",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rYkRRMTNPWE9NTTFySElKemhfc3h2b0RVWWhULUNCbXlRRmcta2RnWG1kRHQzMFhoYWdLV2F2THJkWGF3N2Q0TTh0Y3lSb1duQ1lHM0FnenJyQ280UFl5NGR6N3VXdWhGLUE?oc=5",
-        "source": "Wirtschaftsjournal",
-        "pubDate": "2026-12-04"
-      },
-      {
-        "title": "Strompreis-Schock! ÖVP-Hattmannsdorfer treibt Haushalte in den Ruin",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDRwa1FudXhPakdlMF8zWDFSREFULTY5QWU2VTBKcV9jWEZHVTdEYUxfVUV5ZWRmR1RvYmptT3g0b3RkMHpITDFnSGFLRWFQT0lGendzNGlZVm9VR2JQbDBaVkJBZXNSXy1xT1cySFZ0c1gwUEYtelV0OEpOOFVaVHFKSEJnV010ek12TDFKUm5qZ1E1TmV3YVpuMGhjZlRzUzM5MFdSY0NSaVBobHI5Z0xmYmpYNnJv?oc=5",
-        "source": "FPÖ",
         "pubDate": "2026-12-04"
       }
     ]
