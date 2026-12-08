@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-07T08:17:45.044Z",
-  "lastUpdatedFormatted": "07.12.2026, 09:17",
-  "dataAsOf": "2026-12-07T05:30:00.000Z",
+  "lastUpdated": "2026-12-08T02:02:17.289Z",
+  "lastUpdatedFormatted": "08.12.2026, 03:02",
+  "dataAsOf": "2026-12-07T22:15:00.000Z",
   "version": "3.0.0",
   "sources": [
     {
@@ -21,32 +21,32 @@
   "sourceStatus": {
     "generation": {
       "ok": true,
-      "lastAttempt": "2026-12-07T08:17:45.044Z",
-      "lastSuccess": "2026-12-07T08:17:45.044Z",
-      "dataUntil": "2026-12-07T05:30:00.000Z"
+      "lastAttempt": "2026-12-08T02:02:17.289Z",
+      "lastSuccess": "2026-12-08T02:02:17.289Z",
+      "dataUntil": "2026-12-07T22:15:00.000Z"
     },
     "prices": {
       "ok": true,
-      "lastAttempt": "2026-12-07T08:17:45.044Z",
-      "lastSuccess": "2026-12-07T08:17:45.044Z",
-      "dataUntil": "2026-12-07T08:15:00.000Z"
+      "lastAttempt": "2026-12-08T02:02:17.289Z",
+      "lastSuccess": "2026-12-08T02:02:17.289Z",
+      "dataUntil": "2026-12-08T02:00:00.000Z"
     },
     "crossBorder": {
       "ok": true,
-      "lastAttempt": "2026-12-07T08:17:45.044Z",
-      "lastSuccess": "2026-12-07T08:17:45.044Z",
-      "dataUntil": "2026-12-07T06:00:00.000Z"
+      "lastAttempt": "2026-12-08T02:02:17.289Z",
+      "lastSuccess": "2026-12-08T02:02:17.289Z",
+      "dataUntil": "2026-12-08T00:00:00.000Z"
     },
     "weeklyStats": {
       "ok": true,
-      "lastAttempt": "2026-12-07T08:17:45.044Z",
-      "lastSuccess": "2026-12-07T08:17:45.044Z",
-      "dataUntil": "2026-12-06"
+      "lastAttempt": "2026-12-08T02:02:17.289Z",
+      "lastSuccess": "2026-12-08T02:02:17.289Z",
+      "dataUntil": "2026-12-07"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2026-12-07T08:17:45.044Z",
-      "lastSuccess": "2026-12-07T08:17:45.044Z",
+      "lastAttempt": "2026-12-08T02:02:17.289Z",
+      "lastSuccess": "2026-12-08T02:02:17.289Z",
       "dataUntil": "2026-12-07"
     }
   },
