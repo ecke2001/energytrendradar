@@ -1,19 +1,15 @@
 {
-  "currentPercent": 89,
+  "currentPercent": 72,
   "trend": [
-    59,
     45,
     42,
     41,
     47,
     42,
-    37
+    37,
+    85
   ],
   "daily": [
-    {
-      "date": "2026-12-01",
-      "percent": 59
-    },
     {
       "date": "2026-12-02",
       "percent": 45
@@ -37,6 +33,10 @@
     {
       "date": "2026-12-07",
       "percent": 37
+    },
+    {
+      "date": "2026-12-08",
+      "percent": 85
     }
   ]
 }
