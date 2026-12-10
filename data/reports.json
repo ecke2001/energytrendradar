@@ -3,24 +3,24 @@
     "id": "report-2026-kw50",
     "weekNumber": 50,
     "year": 2026,
-    "title": "Wochenbericht KW 50/2026: Wasserkraft 473 GWh, Spotpreis Ø 380,01 €/MWh",
-    "dateGenerated": "2026-12-09",
-    "executiveSummary": "Im Zeitraum 02.12.2026–08.12.2026 erzeugten Österreichs Wasserkraftwerke 473 GWh – davon 224 GWh aus Laufwasserkraft und 249 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 49 %. Der Day-Ahead-Preis lag im Schnitt bei 380,01 €/MWh (Spanne 213,41 bis 1 000,99 €/MWh). Österreich war in Summe Netto-Importeur (300,5 GWh). Gegenüber dem Vorbericht: Wasserkraft -2 %, Spotpreis-Durchschnitt +9 %.",
+    "title": "Wochenbericht KW 50/2026: Wasserkraft 495 GWh, Spotpreis Ø 387,14 €/MWh",
+    "dateGenerated": "2026-12-10",
+    "executiveSummary": "Im Zeitraum 03.12.2026–09.12.2026 erzeugten Österreichs Wasserkraftwerke 495,2 GWh – davon 250 GWh aus Laufwasserkraft und 245,2 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 45 %. Der Day-Ahead-Preis lag im Schnitt bei 387,14 €/MWh (Spanne 213,41 bis 1 000,99 €/MWh). Österreich war in Summe Netto-Importeur (306,8 GWh). Gegenüber dem Vorbericht: Wasserkraft +3 %, Spotpreis-Durchschnitt +11 %.",
     "austriaHighlights": [
-      "Laufwasserkraft: 224 GWh, Tageswerte zwischen 11,5 GWh (08.12.2026) und 40,1 GWh (04.12.2026).",
+      "Laufwasserkraft: 250 GWh, Tageswerte zwischen 29,6 GWh (06.12.2026) und 40,1 GWh (04.12.2026).",
       "Spotmarkt: teuerster Tag 03.12.2026 (Ø 537,34 €/MWh), günstigster Tag 06.12.2026 (Ø 287,91 €/MWh).",
-      "Photovoltaik lieferte 111,1 GWh, Windkraft 83 GWh, Gaskraftwerke 363,7 GWh bei einem Verbrauch von 1 370,4 GWh.",
-      "Grenzflüsse aktuell: Saldo -1 535 MW (Netto-Import); größter Einzelfluss: Tschechien -1 271 MW (Import)."
+      "Photovoltaik lieferte 28,2 GWh, Windkraft 102,6 GWh, Gaskraftwerke 402,8 GWh bei einem Verbrauch von 1 368,4 GWh.",
+      "Grenzflüsse aktuell: Saldo -1 765 MW (Netto-Import); größter Einzelfluss: Tschechien -1 264 MW (Import)."
     ],
     "internationalHighlights": [
       "Weniger Strom aus Wasserkraft und Biomasse, Rekord bei Solar, Windkraft auf gutem Niveau (energiezukunft, 09.12.2026)",
       "Netzausbau: Eine Stromautobahn für die Windenergie (energiezukunft, 09.12.2026)",
-      "Solarstrom erreichte 2025 Höchstwerte für einen Dezembertag (Denkstrom, 08.12.2026)"
+      "Top of the Table + AfD-Regierung und Klimaschutz + EEG-Einigung (Table.Briefings, 08.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Im Mittel 32 GWh pro Tag (≈ 1 333 MW). Zweite gegenüber erster Wochenhälfte: -34 % – sinkende Wasserführung.",
-      "pumpspeicherStatus": "Turbinenbetrieb 249 GWh, Pumpbetrieb 41 GWh. Die Preisspanne von 787,58 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
-      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 224 GWh gegenüber 244,8 GWh im Vorbericht (-8 %).",
+      "laufkraftTrend": "Im Mittel 35,7 GWh pro Tag (≈ 1 488 MW). Zweite gegenüber erster Wochenhälfte: -5 % – weitgehend stabil.",
+      "pumpspeicherStatus": "Turbinenbetrieb 245,2 GWh, Pumpbetrieb 45,7 GWh. Die Preisspanne von 787,58 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 250 GWh gegenüber 244,8 GWh im Vorbericht (+2 %).",
       "projektUpdates": [
         "Turbinen abgeschaltet - Dürre: Geografie kommt Wasserkraftwerken zugute (Kronen Zeitung, 08.12.2026)",
         "VERBUND: Verträge zum Verkauf der französischen Gas-Kombikraftwerke unterschrieben - Aktiennews (AktienCheck.de, 06.12.2026)",
@@ -35,48 +35,48 @@
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 787,58 €/MWh und 41 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 787,58 €/MWh und 45,7 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Österreich war Netto-Importeur (300,5 GWh). Größter aktueller Fluss: Tschechien (-1 271 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Österreich war Netto-Importeur (306,8 GWh). Größter aktueller Fluss: Tschechien (-1 264 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-12-02",
-    "periodEnd": "2026-12-08",
-    "dataAsOf": "2026-12-09T07:45:00.000Z",
-    "generatedAt": "2026-12-09T11:27:23.672Z",
+    "periodStart": "2026-12-03",
+    "periodEnd": "2026-12-09",
+    "dataAsOf": "2026-12-10T00:15:00.000Z",
+    "generatedAt": "2026-12-10T03:05:11.441Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Wasserkraft gesamt (7 Tage)",
-        "value": "473 GWh"
+        "value": "495,2 GWh"
       },
       {
         "label": "Laufwasserkraft",
-        "value": "224 GWh"
+        "value": "250 GWh"
       },
       {
         "label": "Speicher- & Pumpspeicherturbinen",
-        "value": "249 GWh"
+        "value": "245,2 GWh"
       },
       {
         "label": "Pumpenergie (Speicherung)",
-        "value": "41 GWh"
+        "value": "45,7 GWh"
       },
       {
         "label": "Photovoltaik / Wind",
-        "value": "111,1 / 83 GWh"
+        "value": "28,2 / 102,6 GWh"
       },
       {
         "label": "Erneuerbaren-Anteil an der Erzeugung",
-        "value": "49 %"
+        "value": "45 %"
       },
       {
         "label": "Day-Ahead Ø (Min / Max)",
-        "value": "380,01 €/MWh (213,41 / 1 000,99)"
+        "value": "387,14 €/MWh (213,41 / 1 000,99)"
       },
       {
         "label": "Stunden mit Negativpreisen",
@@ -84,36 +84,72 @@
       },
       {
         "label": "Netto-Import (7 Tage)",
-        "value": "300,5 GWh"
+        "value": "306,8 GWh"
       },
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "2 746 MW (28 % der Last)"
+        "value": "1 596 MW (22 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "345,93 €/MWh"
+        "value": "206,31 €/MWh"
       }
     ],
     "totals": {
-      "laufkraftGWh": 224,
-      "speicherGWh": 249,
-      "pumpenGWh": 41,
-      "pvGWh": 111.1,
-      "windGWh": 83,
-      "biomasseGWh": 48.9,
-      "gasGWh": 363.7,
-      "loadGWh": 1370.4,
-      "renewableGWh": 537.8,
-      "totalGenerationGWh": 1100.2,
-      "renewableSharePercent": 49,
-      "priceAvg": 380.01,
+      "laufkraftGWh": 250,
+      "speicherGWh": 245.2,
+      "pumpenGWh": 45.7,
+      "pvGWh": 28.2,
+      "windGWh": 102.6,
+      "biomasseGWh": 48.8,
+      "gasGWh": 402.8,
+      "loadGWh": 1368.4,
+      "renewableGWh": 499.2,
+      "totalGenerationGWh": 1098,
+      "renewableSharePercent": 45,
+      "priceAvg": 387.14,
       "priceMin": 213.41,
       "priceMax": 1000.99,
       "negativePriceHours": 0,
-      "netExportGWh": -300.5
+      "netExportGWh": -306.8
     },
     "newsSources": [
+      {
+        "title": "Verbund Anleihe: Green Bond über 600 Millionen Euro mit 4,125 Prozent Kupon und acht Jahren Laufzeit – warum kostet der zweite Green Bond 2026 rund 75 Basispunkte mehr als der erste?",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOME9JRjlYYmV6RjVRZm80WU9sbHJMOVhFa3phQ1N5MEQ1RlZEejNhMi1yeU1BVXN0cktBYzg0QmQxWjJrN0pEQmgxYXdydVNYbm5ud1FlcW1ycmRwTG05WFVVdXlpd01yNlpXZjVJSXNkSFRScWlHcDItUFVJTkc1SzNGQjhISTJ3Z1pTR2l6QWF3VEVsM3FrSmtmZktsYWlzMzRHUlZiRXBOQkt5dkE?oc=5",
+        "source": "AktienCheck.de",
+        "pubDate": "2026-12-09"
+      },
+      {
+        "title": "Hohe Strompreise: Österreich bekommt wieder eine Preisbremse",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXcyR3RPcnBoMmZrN0I0a0lKbnNIa3VfYi1UQ3NrdFphdGNremlqVXN3Tm1rRnhZNjUxeEd0ZzJVRnVBLS1OWXdyR2lBZmVaNnRPYmJMNExpMXM2a19WSmxVNXU1UEgzeGdMazlncktMVURzeHU1T3hoVEF2WVZWcml0WkZBUFNKeExuemwtUTB1Njc1QnJhLVdTZmFJeEEwMS1vRGZzTS1vVGM?oc=5",
+        "source": "Der Standard",
+        "pubDate": "2026-12-09"
+      },
+      {
+        "title": "Besser Roboter abschreiben als den Standort",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjctYWZkQnV3bF9jdFJMRTExak4tXzc2VzJMaUxTTS1lT0JsaGxDcUVLUDdzQzNicUFOQ2Q3d1dzRS1QUkxxVFF5VlREZlZ6VXBpbWU4VDNoRnQ2SU5wbGc4OENOaWhOc1JiN3c4STNscW9BaS1CaWtrcGZLSTBlNXhIbk5DNXM?oc=5",
+        "source": "DiePresse.com",
+        "pubDate": "2026-12-09"
+      },
+      {
+        "title": "Strompreis-Krisenschutz und Speicheroffensive: 65 Millionen Euro jährlich für Kleinspeicher",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSDJfSTRJV19WUmxvQnNTS0VCb2s2UGhBVjRuby05eUM5dTZnYUlwS0Y3TDJhRnVZR2UydjE4ZGVrQ25tcUpXeW9rVmJyRmw0V211aXZDUkljZG5Hdkw0TC1XTTJVVC1TREljSEVJQUNWQmN6Z1FmMkp5ZEdPUTFFUE9ucE1aTFNpWlpvQjJ6TDdCYTVlMmRiT1JRZzJHdkJjR3YwV3dIeFRsc2w1MGpZOTk3Z3VKNHhhNTFpaXEzWU9RQ2c?oc=5",
+        "source": "Ökonews",
+        "pubDate": "2026-12-09"
+      },
+      {
+        "title": "Neue Preise drohen – Bei Strom und Gas laufen 2027 die Rabatte aus",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWVjMlNmV2RMM3gyZzBhTC0xUFpTbFZfd2lFLVFpZWFMT1Z5STFYdDRKSzI4Q0ludHNJdDEzR3AxMEtRVVdRbFlHN3pEUThiajRKNkwtTHB6NkxXc0xNSnJqVVEzX0lyUWhtaHBXQkprTG1SSU1oMGVOczhEb0RmekdsRG8?oc=5",
+        "source": "Heute",
+        "pubDate": "2026-12-09"
+      },
+      {
+        "title": "Acht neue Reaktoren: Macron drückt aufs Atom-Gas, und Österreich schaut zu",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWUwU1JZLUxleHY2WTRtRXRtbkh6NFZCb0doS2NYUzEzZEZhVEZhOGRDZkRwQWRPaWZWall6VE13T3hoVjloZXJfdVJZMklTTFVYUnNyNnlQSVAwR2dCVHJSb3hSSURwOVNrS3ZfMW1rSlg2djNjM1hqRjZZdGJhMEF2LUtEWGd3NFlnRDJidmo5X3A3VU85eTEtSGVNSTdhNWtVem13?oc=5",
+        "source": "exxpress",
+        "pubDate": "2026-12-09"
+      },
       {
         "title": "Weniger Strom aus Wasserkraft und Biomasse, Rekord bei Solar, Windkraft auf gutem Niveau",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMnRLZWwxaDhHUlFKenVYVkRhSm11TW0yRWI1TXUwNDhlaW9CRm95Q2lHUkM4bGNwZ0F1VWFjYnZZclpsaWJfMVQtaHZiQ3QwN3VjWVR6QlYxdXZ1OWgwUkVDWUNlOUlMV1RMd1hGb2F3XzkxbGNxNWxsUmszdlNrc1cwOEw1dW5EcXpWT3NzY0tqTnJLemFwMUQ5dTJXdkFKMFU4UjdENFpQYTBybkhuWUtWUmxhSU1SZVBpSTZTUTE4ZUpabWc?oc=5",
@@ -125,42 +161,6 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUDRXS0JfUVd0UG1mZWUyLXBfX1p0R2ZYUGViSEU5OV9nVFE2NGhHUl9lcUVtT1NwUEdxazEyb0ZwQUk3MTFZNEM3Y0xmazNaODB1cERscmNmZU5QajQyN3VFb1IzRHBEWjd2RjdvV3ZScFZ3Rl9peDZhUnl5WUk1Nml1N0t0UWVWYWlwcWpYQWcwTFB5em9mMUVrWTJVUjFoQVZodkRxaFJSRC1mVmV6aThTRlhfdDAwNk1V?oc=5",
         "source": "energiezukunft",
         "pubDate": "2026-12-09"
-      },
-      {
-        "title": "Turbinen abgeschaltet - Dürre: Geografie kommt Wasserkraftwerken zugute",
-        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zdmxRUmkteF9TWnM2Sk82RFZoblE4U0UxdllLSl9zWDhSazJVRThVNEFBcjFnMnhrMW5xOGZnSmR0dw?oc=5",
-        "source": "Kronen Zeitung",
-        "pubDate": "2026-12-08"
-      },
-      {
-        "title": "Ein Euro rein, viele Euro zurück",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WLXl0UnloNWJtOFhWNzh4SU1iTEk2LXNfQVBBb1A3RHVPWkZmUjRsaEZjdmVuYnR2NUp1cmFEeFctc3IzREo3OXlhcVJmSm4zblFVTWgyT054cXJ6bFFiT1RyV0JydWRZaWc?oc=5",
-        "source": "Report Verlag",
-        "pubDate": "2026-12-08"
-      },
-      {
-        "title": "AEA-Studie: „Milliarden für Österreich, nicht für Öl- und Gasdiktatoren“",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeU1FLUlGbm9VVXY3Y2hkbDZrS2RtelE4Wm5xbkFqRHV5ZWgzLWlCR0ZDT1FqdUF2MV8yeDhMTG5LUEFXNkdRUl9ua2hGYU9yOWQ4VHZDSDZyN1FvaDc1Nk95VlV5dERZcDZuQXRqaDJHVWMtbVZjVGd5eDdKZXBfeThvSHVrUktXZ1ZCYk1ZSnVabUp2SUpNbjVBUmc2UWhZT0ViVXVKcw?oc=5",
-        "source": "Ökonews",
-        "pubDate": "2026-12-08"
-      },
-      {
-        "title": "Vienna Forum on Climate Action: Energiewende kommt zu langsam voran",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWVESVBOUDBJVGp3R25VbUNYMUVRVERaR1RsWHRLREc5emtRVm5MZmZuaG9qckh4T3JIUUhURG1hMlAtaWJKaXVYVXZZZXNzdTE3Y3RiQ0pMb2d6aTVsWi1pdUF0SXZzR2xxczQ2anpWdjYtWWw2QjdxWFVhdVBWLVFrUXdUMC1Hd0Z1YUR6cWJIUzBpdElKODliazhXSDll?oc=5",
-        "source": "Ökonews",
-        "pubDate": "2026-12-08"
-      },
-      {
-        "title": "Verbund News aktuell: Dürre drückt den Gewinn um 43 Prozent, Raiffeisen hebt das Ziel auf 73 Euro",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZdXVuTC1wa2tNSFhmZkMwdUMyRk15ZEhIMFJWUE1QbmZVRGRJTDByazVNM2NXbWhYaFpHOTlUNENveFVBOEZSR1dva0JoVk1aemhQVFJmZTJOTmtMeTlVWQ?oc=5",
-        "source": "AktienCheck.de",
-        "pubDate": "2026-12-08"
-      },
-      {
-        "title": "Andritz News aktuell: Aktienrückkauf über bis zu 190 Millionen Euro läuft",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXb3IzNy1xOHdfenpMZFlxZHJXUFhDNEh1RHZ1OXRGdl93UzBCZmpuRjZ0cVJUbWFPOEJDaXRGQVIzal9zUDFZMy0wNzd0TUxCUEFiek1pRXpyMTFIbHY2cg?oc=5",
-        "source": "AktienCheck.de",
-        "pubDate": "2026-12-08"
       }
     ]
   },
