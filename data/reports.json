@@ -3,28 +3,28 @@
     "id": "report-2026-kw51",
     "weekNumber": 51,
     "year": 2026,
-    "title": "Wochenbericht KW 51/2026: Wasserkraft 448 GWh, Spotpreis Ø 273,94 €/MWh",
-    "dateGenerated": "2026-12-15",
-    "executiveSummary": "Im Zeitraum 08.12.2026–14.12.2026 erzeugten Österreichs Wasserkraftwerke 448,4 GWh – davon 337,1 GWh aus Laufwasserkraft und 111,3 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 62 %. Der Day-Ahead-Preis lag im Schnitt bei 273,94 €/MWh (Spanne 144,18 bis 582,85 €/MWh). Österreich war in Summe Netto-Importeur (93,5 GWh). Gegenüber dem Vorbericht: Wasserkraft -0 %, Spotpreis-Durchschnitt -8 %.",
+    "title": "Wochenbericht KW 51/2026: Wasserkraft 483 GWh, Spotpreis Ø 267,71 €/MWh",
+    "dateGenerated": "2026-12-16",
+    "executiveSummary": "Im Zeitraum 09.12.2026–15.12.2026 erzeugten Österreichs Wasserkraftwerke 482,7 GWh – davon 382,1 GWh aus Laufwasserkraft und 100,6 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 62 %. Der Day-Ahead-Preis lag im Schnitt bei 267,71 €/MWh (Spanne 144,18 bis 582,85 €/MWh). Österreich war in Summe Netto-Importeur (96,2 GWh). Gegenüber dem Vorbericht: Wasserkraft +7 %, Spotpreis-Durchschnitt -11 %.",
     "austriaHighlights": [
-      "Laufwasserkraft: 337,1 GWh, Tageswerte zwischen 34,8 GWh (08.12.2026) und 64,4 GWh (14.12.2026).",
+      "Laufwasserkraft: 382,1 GWh, Tageswerte zwischen 39,4 GWh (09.12.2026) und 80,9 GWh (15.12.2026).",
       "Spotmarkt: teuerster Tag 09.12.2026 (Ø 345,54 €/MWh), günstigster Tag 12.12.2026 (Ø 210,47 €/MWh).",
-      "Photovoltaik lieferte 17,1 GWh, Windkraft 379,3 GWh, Gaskraftwerke 398 GWh bei einem Verbrauch von 1 352,8 GWh.",
-      "Grenzflüsse aktuell: Saldo +709 MW (Netto-Export); größter Einzelfluss: Slowenien +1 414 MW (Export)."
+      "Photovoltaik lieferte 16,3 GWh, Windkraft 346 GWh, Gaskraftwerke 411,4 GWh bei einem Verbrauch von 1 378,2 GWh.",
+      "Grenzflüsse aktuell: Saldo -189 MW (Netto-Import); größter Einzelfluss: Tschechien -1 695 MW (Import)."
     ],
     "internationalHighlights": [
       "Bundestag beschließt EEG-Novelle und Netzpaket (stadt+werk, 15.12.2026)",
-      "EEG 2027: Solarstrom vom Mittag soll in Batterien fließen (Solarify - Energie für die Zukunft, 12.12.2026)",
-      "Energiegesetze-Ticker: Welches Vorhaben wie weit ist (ZFK – Zeitung für kommunale Wirtschaft, 11.12.2026)"
+      "Energiemonitor: Schafft Deutschland die Energiewende? (DIE ZEIT, 14.12.2026)",
+      "Wie hart trifft die Energiekrise Deutschland? Aktuelle Energiepreise im Überblick (FAZ, 13.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Im Mittel 48,2 GWh pro Tag (≈ 2 007 MW). Zweite gegenüber erster Wochenhälfte: +41 % – steigende Wasserführung.",
-      "pumpspeicherStatus": "Turbinenbetrieb 111,3 GWh, Pumpbetrieb 76,9 GWh. Die Preisspanne von 438,67 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
-      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 337,1 GWh gegenüber 308 GWh im Vorbericht (+9 %).",
+      "laufkraftTrend": "Im Mittel 54,6 GWh pro Tag (≈ 2 274 MW). Zweite gegenüber erster Wochenhälfte: +38 % – steigende Wasserführung.",
+      "pumpspeicherStatus": "Turbinenbetrieb 100,6 GWh, Pumpbetrieb 75,8 GWh. Die Preisspanne von 438,67 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 382,1 GWh gegenüber 308 GWh im Vorbericht (+24 %).",
       "projektUpdates": [
-        "Plattformtreffen der V2G Alliance Austria: Einsatz von E-Autos als Stromspeicher | (AUTO & Wirtschaft, 10.12.2026)",
-        "Weniger Strom aus Wasserkraft und Biomasse, Rekord bei Solar, Windkraft auf gutem Niveau (energiezukunft, 09.12.2026)",
-        "Netzausbau: Eine Stromautobahn für die Windenergie (energiezukunft, 09.12.2026)"
+        "Elektrifizierung als Standortfrage: Ausbau von sauberem Winterstrom gefragt (Ökonews, 15.12.2026)",
+        "Kleinwasserkraft fordert korrekte Werte für EAG-Verordnung (Pressefeuer, 15.12.2026)",
+        "Plattformtreffen der V2G Alliance Austria: Einsatz von E-Autos als Stromspeicher | (AUTO & Wirtschaft, 10.12.2026)"
       ]
     },
     "strategicTips": [
@@ -35,40 +35,40 @@
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 438,67 €/MWh und 76,9 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 438,67 €/MWh und 75,8 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Österreich war Netto-Importeur (93,5 GWh). Größter aktueller Fluss: Slowenien (+1 414 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Österreich war Netto-Importeur (96,2 GWh). Größter aktueller Fluss: Tschechien (-1 695 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-12-08",
-    "periodEnd": "2026-12-14",
-    "dataAsOf": "2026-12-15T10:45:00.000Z",
-    "generatedAt": "2026-12-15T13:58:44.784Z",
+    "periodStart": "2026-12-09",
+    "periodEnd": "2026-12-15",
+    "dataAsOf": "2026-12-16T05:30:00.000Z",
+    "generatedAt": "2026-12-16T08:36:20.603Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Wasserkraft gesamt (7 Tage)",
-        "value": "448,4 GWh"
+        "value": "482,7 GWh"
       },
       {
         "label": "Laufwasserkraft",
-        "value": "337,1 GWh"
+        "value": "382,1 GWh"
       },
       {
         "label": "Speicher- & Pumpspeicherturbinen",
-        "value": "111,3 GWh"
+        "value": "100,6 GWh"
       },
       {
         "label": "Pumpenergie (Speicherung)",
-        "value": "76,9 GWh"
+        "value": "75,8 GWh"
       },
       {
         "label": "Photovoltaik / Wind",
-        "value": "17,1 / 379,3 GWh"
+        "value": "16,3 / 346 GWh"
       },
       {
         "label": "Erneuerbaren-Anteil an der Erzeugung",
@@ -76,7 +76,7 @@
       },
       {
         "label": "Day-Ahead Ø (Min / Max)",
-        "value": "273,94 €/MWh (144,18 / 582,85)"
+        "value": "267,71 €/MWh (144,18 / 582,85)"
       },
       {
         "label": "Stunden mit Negativpreisen",
@@ -84,40 +84,64 @@
       },
       {
         "label": "Netto-Import (7 Tage)",
-        "value": "93,5 GWh"
+        "value": "96,2 GWh"
       },
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "3 876 MW (40 % der Last)"
+        "value": "4 104 MW (47 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "252,12 €/MWh"
+        "value": "264,87 €/MWh"
       }
     ],
     "totals": {
-      "laufkraftGWh": 337.1,
-      "speicherGWh": 111.3,
-      "pumpenGWh": 76.9,
-      "pvGWh": 17.1,
-      "windGWh": 379.3,
-      "biomasseGWh": 48.5,
-      "gasGWh": 398,
-      "loadGWh": 1352.8,
-      "renewableGWh": 819,
-      "totalGenerationGWh": 1312.1,
+      "laufkraftGWh": 382.1,
+      "speicherGWh": 100.6,
+      "pumpenGWh": 75.8,
+      "pvGWh": 16.3,
+      "windGWh": 346,
+      "biomasseGWh": 48.4,
+      "gasGWh": 411.4,
+      "loadGWh": 1378.2,
+      "renewableGWh": 827.1,
+      "totalGenerationGWh": 1325.5,
       "renewableSharePercent": 62,
-      "priceAvg": 273.94,
+      "priceAvg": 267.71,
       "priceMin": 144.18,
       "priceMax": 582.85,
       "negativePriceHours": 0,
-      "netExportGWh": -93.5
+      "netExportGWh": -96.2
     },
     "newsSources": [
+      {
+        "title": "EU-Förderbank gewährt Wien Energie Darlehen in Höhe von 400 Mio. Euro für Windparks",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjRSbWJfU3p0MVlpbUE3ZklLTllYMGpUUVBPQ0R5M20tZU05UXpkTnBNS1pqX1MwS1dteHo0RlRWNmlZUmtrcHoxOG44T3M4cWVTeUExNnB6bHRwYUc4MThrbnN6Wl91WTVfczQxclppbF9SUzctVDR3dTloVzZBZDZYbE8yandtU2tRXzMwRGp4bC1TNzBhbXpvLVdoX2gwcHVvSGJqLXZ6dw?oc=5",
+        "source": "DiePresse.com",
+        "pubDate": "2026-12-16"
+      },
+      {
+        "title": "Wie Europas Angst vor Rechenzentren China nützt",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oMzk5QS1pbzFydTJyUEdYZzRJUzJUbmdhU3NTV2FleWl2NU54Ym9tSy1JV3liM0lWdWJDSm15Wm40akRNWl80am5MTVNRZUhEdG4tWV9MTzhLOENLTjM2T2MxMXpwbFdvRFpveG5JZ0ZXQQ?oc=5",
+        "source": "Der Pragmaticus",
+        "pubDate": "2026-12-16"
+      },
+      {
+        "title": "Elektrifizierung als Standortfrage: Ausbau von sauberem Winterstrom gefragt",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2pJSWh5TmwxVEcySWJDV0dQQmYwcTR0T0hheHM5Y0tJSGtCUnlyOEJwYjFzb3o4alhWaG51TTNCMXZWQ1VLSDB1Z2Jja1hQZHQyVVl0aWdXcVB3czExQjlfWTNlcWV4dmI0Nmhkd0dSTmRHb2RRUGh0TXpvWHN1a211a2ZrQ3BXaEpKOHVxUW9xSHJMczl6MlJXOWMtMVR0NzdnMjVJc3loZm8?oc=5",
+        "source": "Ökonews",
+        "pubDate": "2026-12-15"
+      },
       {
         "title": "Energiewende soll Konjunkturmotor werden",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1F5aldmai1jOFVGTkdWOURPNmxOWERXLVB0dWNHVlRmUUxqMzZiX0l2OUpXclhIczFGLWk0cWZESXZOMFN6MXpwT0o0VG1DWjFoQUthdFV4bE9ETjZUTzlvVVJ1djIzNFdMckI1V1NSSDcyTFEwVzRMUi1BaG5SelFtVl95SVJNbGdXQk5FRQ?oc=5",
         "source": "Energynewsmagazine",
+        "pubDate": "2026-12-15"
+      },
+      {
+        "title": "Kleinwasserkraft fordert korrekte Werte für EAG-Verordnung",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1BuWTFveXI1QVNvMDdQYnNYMmxvb3ZuWFZhRzhiN0Z6VE1aZmsxNkJaZnRnNTZPRVQySF92NE9ZVTd3X0Q4UGtDanVtdXloVXh1UURJR3l3MkYtWWE2NUxfcFFBVDVLTldKUTl2NV9wVDYwdUF2M0ptOEM1aUJTQnZmTVlERWVOZG5XWUlsU1Y1NWZuSWdEYw?oc=5",
+        "source": "Pressefeuer",
         "pubDate": "2026-12-15"
       },
       {
@@ -127,40 +151,16 @@
         "pubDate": "2026-12-15"
       },
       {
-        "title": "Wie Österreich die Energiewende zum Standortvorteil machen will",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTdhV1gyMHFiTjNDMGlqY0N5ckJTX3k2QVA3VTU3alN6YTlxeFZlZkNxOVBYeE1JSVJCRTlGRnpXaFRVb3lMSUFxVGVrbmJiSm5rOW5GdENhV1ZzTmV1bW15UTlrLWU2emsydW05cUhFNEkwRjBHVmt0dGx3UDdCeloyLXkwRC1kUURzZnB5Y2VkUWl3cnJXZXhHQ3ZsUzVlcURR?oc=5",
-        "source": "DiePresse.com",
+        "title": "Fahrplan: Österreich will wieder Strom exportieren",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1jWl9sdk4wc01sQjZIWlhrWF9lSUtaNXNxUkZzcHdpSzBOeU56R05oMWVsaTZsYTJYNVRmbmhqZUFmNFVwWWc?oc=5",
+        "source": "ORF",
         "pubDate": "2026-12-15"
       },
       {
-        "title": "Bundestag beschließt EEG-Novelle und Netzpaket",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlBvT254bGczblZDS0NnajZ0VllXRVVOQXBSYnZUQm5OeVNfM0FmVFJGMTBYXzQxaWZjUEg4MGVnQklBaTZlZ1BMcjZCczhLcUpsamg0OG5mM0ViSDFfbnlHMXNPLXRqRzdPaVY3LU1QU1FJN3BMSnV4cUtZemdPT0ttczgyMXdtd0RBTldUcFNMR2RwcTJF?oc=5",
-        "source": "stadt+werk",
+        "title": "Verbund-Aktie bei 68,48 Euro: 0,47 Prozent tiefer",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVjZHcnNCODdBaUhVa3RJNXpuNERWWXE2RTNIQ0hXN0lVNkkzbl9sbFJCVWNHVjUxX19tNFhuM0dJamJQM1NWclprcjVIWVBMSF9tYjZTS0VDT1BYZ1RqTXNXcUVTa0xmQ2doaFg0VEdOdS1UYWI2blN5RmcweWNlamhlN2t4d3FDa3AzWVdoWFphRGV0ejhrNUd3RERGNjE0clBsVkswMWZtdw?oc=5",
+        "source": "AD HOC NEWS",
         "pubDate": "2026-12-15"
-      },
-      {
-        "title": "\"Streitkultur\" zu möglichem Böllerverbot",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44S3RpbzBOWWJXdmZERlNMVzE2NmQydzJLYllyZm1JZVBKQzNuZjVEemd5LVZGR1NnMXBqODdLZV9CMjhmTUZYSVktbGVxcERXYms0SjFpWFZKQWlMNGRYeWFlZ091YlZxZlV2UnBaSGxwcjEycnNtSEtoUlBxdw?oc=5",
-        "source": "ORF ON",
-        "pubDate": "2026-12-14"
-      },
-      {
-        "title": "Regierung sucht einen Weg aus der Strompreisfalle",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3FRUmFDWHlPM2FEZXQ4YU1yNXcwQVVIallucm9JckM5UlJCRVIxY1RtVnlGWlVwTG5BRFRCblUzUlNja2dyd0Jydkw0TkRZVnhONFNEQVdVbWlHTC1LOE9jR3lZY1lLU0hSSWFrcEh4NmJrYzdmUGNISElld2t6TDQ3anBSYmNqcVZYSGY1VFA4bnJW?oc=5",
-        "source": "Kurier",
-        "pubDate": "2026-12-14"
-      },
-      {
-        "title": "Portugal bezieht im November mehr als drei Viertel des Stroms aus erneuerbaren Energien",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXI4UkNqbV9QWHpTWF9UTU5Yc0hKYlZFRXllY3ltTURVTGtENVkwWEZlZUd2bDctM0VLcmNXUDJMTFNTa1dreERDTlNOdzhrQzY4MTlCTFlPQ2s5UGFIek0zWGUyUDZtNlZiMHA1dVhMVFphdVpzcVdMVjZzdE9nUm1NUHY1YTlGOW9RNm91TldpUmVUSV9kQ1NMamh4X1ZXcGlqenNCTk1CX0F4eUpldXVB?oc=5",
-        "source": "IndexBox",
-        "pubDate": "2026-12-14"
-      },
-      {
-        "title": "Strompreis-Wahnsinn: Industrie drosselt Produktion, während ÖVP-Hattmannsdorfer im Dunkeln tappt",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYklHSmV4cmJpanRxb19haVVRVnZRZEd2b2k4Z3hxcWtYcHRFZjJwWGo3bkFyOGxqdDI3UFVpYlcyS3paNjFrRHFKdHlqZTF3d2JlLTFzREx6OGJvak44MzVQTFpFMlk1SmE0d0VIbmlta3FfSDgwMGRrSGl3a0VVRUlWUDZLODhFczkzWTRoMWota19MRHc0Yi1HUURqalRYRmhKQU5iU1ZxcllIaDN3dGtsNWJtOGRORVJwNWotSm1lc2lJajdTX1dmOUZYN05Rd0d2bEVoVld2TDBNa3dj?oc=5",
-        "source": "FPÖ",
-        "pubDate": "2026-12-14"
       }
     ]
   },
