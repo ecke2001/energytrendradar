@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-17T22:07:17.662Z",
-  "lastUpdatedFormatted": "17.12.2026, 23:07",
-  "dataAsOf": "2026-12-17T20:00:00.000Z",
+  "lastUpdated": "2026-12-18T05:26:40.329Z",
+  "lastUpdatedFormatted": "18.12.2026, 06:26",
+  "dataAsOf": "2026-12-18T03:30:00.000Z",
   "version": "3.0.0",
   "sources": [
     {
@@ -21,34 +21,36 @@
   "sourceStatus": {
     "generation": {
       "ok": true,
-      "lastAttempt": "2026-12-17T22:07:17.662Z",
-      "lastSuccess": "2026-12-17T22:07:17.662Z",
-      "dataUntil": "2026-12-17T20:00:00.000Z"
+      "lastAttempt": "2026-12-18T05:26:40.329Z",
+      "lastSuccess": "2026-12-18T05:26:40.329Z",
+      "dataUntil": "2026-12-18T03:30:00.000Z"
     },
     "prices": {
       "ok": true,
-      "lastAttempt": "2026-12-17T22:07:17.662Z",
-      "lastSuccess": "2026-12-17T22:07:17.662Z",
-      "dataUntil": "2026-12-17T22:00:00.000Z"
+      "lastAttempt": "2026-12-18T05:26:40.329Z",
+      "lastSuccess": "2026-12-18T05:26:40.329Z",
+      "dataUntil": "2026-12-18T05:15:00.000Z"
     },
     "crossBorder": {
       "ok": true,
-      "lastAttempt": "2026-12-17T22:07:17.662Z",
-      "lastSuccess": "2026-12-17T22:07:17.662Z",
-      "dataUntil": "2026-12-17T20:00:00.000Z"
+      "lastAttempt": "2026-12-18T05:26:40.329Z",
+      "lastSuccess": "2026-12-18T05:26:40.329Z",
+      "dataUntil": "2026-12-18T03:00:00.000Z"
     },
     "weeklyStats": {
       "ok": true,
-      "lastAttempt": "2026-12-17T22:07:17.662Z",
-      "lastSuccess": "2026-12-17T22:07:17.662Z",
-      "dataUntil": "2026-12-16"
+      "lastAttempt": "2026-12-18T05:26:40.329Z",
+      "lastSuccess": "2026-12-18T05:26:40.329Z",
+      "dataUntil": "2026-12-17"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2026-12-17T22:07:17.662Z",
-      "lastSuccess": "2026-12-17T22:07:17.662Z",
-      "dataUntil": "2026-12-17"
+      "lastAttempt": "2026-12-18T05:26:40.329Z",
+      "lastSuccess": "2026-12-18T05:26:40.329Z",
+      "dataUntil": "2026-12-18"
     }
   },
-  "warnings": []
+  "warnings": [
+    "cross-border: Vorzeichen widerspricht der Erzeugungsbilanz (Bilanz -1164 MW, Saldo 1182 MW) – Konvention prüfen"
+  ]
 }

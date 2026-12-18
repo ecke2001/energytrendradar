@@ -3,80 +3,80 @@
     "id": "report-2026-kw51",
     "weekNumber": 51,
     "year": 2026,
-    "title": "Wochenbericht KW 51/2026: Wasserkraft 507 GWh, Spotpreis Ø 254,75 €/MWh",
-    "dateGenerated": "2026-12-17",
-    "executiveSummary": "Im Zeitraum 10.12.2026–16.12.2026 erzeugten Österreichs Wasserkraftwerke 506,7 GWh – davon 408 GWh aus Laufwasserkraft und 98,7 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 62 %. Der Day-Ahead-Preis lag im Schnitt bei 254,75 €/MWh (Spanne 144,18 bis 582,85 €/MWh). Österreich war in Summe Netto-Importeur (74,1 GWh). Gegenüber dem Vorbericht: Wasserkraft +13 %, Spotpreis-Durchschnitt -15 %.",
+    "title": "Wochenbericht KW 51/2026: Wasserkraft 533 GWh, Spotpreis Ø 240,98 €/MWh",
+    "dateGenerated": "2026-12-18",
+    "executiveSummary": "Im Zeitraum 11.12.2026–17.12.2026 erzeugten Österreichs Wasserkraftwerke 533,4 GWh – davon 429,2 GWh aus Laufwasserkraft und 104,2 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 61 %. Der Day-Ahead-Preis lag im Schnitt bei 240,98 €/MWh (Spanne 144,18 bis 400,39 €/MWh). Österreich war in Summe Netto-Importeur (89 GWh). Gegenüber dem Vorbericht: Wasserkraft +19 %, Spotpreis-Durchschnitt -20 %.",
     "austriaHighlights": [
-      "Laufwasserkraft: 408 GWh, Tageswerte zwischen 41,6 GWh (10.12.2026) und 77,1 GWh (15.12.2026).",
-      "Spotmarkt: teuerster Tag 10.12.2026 (Ø 340,59 €/MWh), günstigster Tag 12.12.2026 (Ø 210,47 €/MWh).",
-      "Photovoltaik lieferte 20,5 GWh, Windkraft 319,3 GWh, Gaskraftwerke 421,9 GWh bei einem Verbrauch von 1 372 GWh.",
-      "Grenzflüsse aktuell: Saldo +1 130 MW (Netto-Export); größter Einzelfluss: Slowenien +1 572 MW (Export)."
+      "Laufwasserkraft: 429,2 GWh, Tageswerte zwischen 47,6 GWh (13.12.2026) und 77,1 GWh (15.12.2026).",
+      "Spotmarkt: teuerster Tag 14.12.2026 (Ø 257,81 €/MWh), günstigster Tag 12.12.2026 (Ø 210,47 €/MWh).",
+      "Photovoltaik lieferte 20,3 GWh, Windkraft 271,1 GWh, Gaskraftwerke 415,7 GWh bei einem Verbrauch von 1 362,2 GWh.",
+      "Grenzflüsse aktuell: Saldo +1 182 MW (Netto-Export); größter Einzelfluss: Tschechien -1 408 MW (Import)."
     ],
     "internationalHighlights": [
-      "EU-Recyclingpläne treffen Energiewirtschaft (energate messenger, 16.12.2026)",
-      "JPMorgan warnt vor ‘größter geopolitischer Schwäche’ Europas (Bloomberg, 15.12.2026)",
-      "Bundestag beschließt EEG-Novelle und Netzpaket (stadt+werk, 15.12.2026)"
+      "Polen hat genug Gas und Kohle – die Energiepreise bleiben eine Herausforderung (CEO Magazyn, 17.12.2026)",
+      "EIB finanziert großes Wind- und Solarprojekt bei Jonava (Die Baltische Rundschau, 17.12.2026)",
+      "Energiemonitor: Schafft Deutschland die Energiewende? (DIE ZEIT, 16.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Im Mittel 58,3 GWh pro Tag (≈ 2 429 MW). Zweite gegenüber erster Wochenhälfte: +39 % – steigende Wasserführung.",
-      "pumpspeicherStatus": "Turbinenbetrieb 98,7 GWh, Pumpbetrieb 551,8 GWh. Die Preisspanne von 438,67 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
-      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 408 GWh gegenüber 308 GWh im Vorbericht (+32 %).",
+      "laufkraftTrend": "Im Mittel 61,3 GWh pro Tag (≈ 2 555 MW). Zweite gegenüber erster Wochenhälfte: +33 % – steigende Wasserführung.",
+      "pumpspeicherStatus": "Turbinenbetrieb 104,2 GWh, Pumpbetrieb 67,7 GWh. Die Preisspanne von 256,21 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 429,2 GWh gegenüber 308 GWh im Vorbericht (+39 %).",
       "projektUpdates": [
-        "Wein, Wasserkraft und viel Wissen: Womit Österreich in Indien punktet (Kurier, 16.12.2026)",
-        "Regen bringt Niederösterreichs Wasserkraft wieder in Schwung (Ökonews, 16.12.2026)",
-        "Vorarlbergs Wasserkraft stabilisiert das Stromnetz (ORF ON, 16.12.2026)"
+        "Energie-AG-Bilanz: Trockenheit belastet Wasserkraft stark (ORF ON, 17.12.2026)",
+        "Österreichische Ichthyol Gesellschaft: Neues Kraftwerk nutzt Wasserkraft der Schwarzlbachquellen (MeinBezirk.at, 17.12.2026)",
+        "November-Bilanz: Strom aus Wind im Plus, Erzeugung aus Wasserkraft und PV im Minus (OTS.at, 17.12.2026)"
       ]
     },
     "strategicTips": [
       {
         "topic": "Preisspitzen bedienen",
-        "recommendation": "Bei einer Preisspanne von 438,67 €/MWh (Minimum 144,18, Maximum 582,85 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
+        "recommendation": "Bei einer Preisspanne von 256,21 €/MWh (Minimum 144,18, Maximum 400,39 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
         "targetGroup": "Erzeuger"
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 438,67 €/MWh und 551,8 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 256,21 €/MWh und 67,7 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Österreich war Netto-Importeur (74,1 GWh). Größter aktueller Fluss: Slowenien (+1 572 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Österreich war Netto-Importeur (89 GWh). Größter aktueller Fluss: Tschechien (-1 408 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-12-10",
-    "periodEnd": "2026-12-16",
-    "dataAsOf": "2026-12-17T01:45:00.000Z",
-    "generatedAt": "2026-12-17T05:54:52.989Z",
+    "periodStart": "2026-12-11",
+    "periodEnd": "2026-12-17",
+    "dataAsOf": "2026-12-18T03:30:00.000Z",
+    "generatedAt": "2026-12-18T05:26:54.226Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Wasserkraft gesamt (7 Tage)",
-        "value": "506,7 GWh"
+        "value": "533,4 GWh"
       },
       {
         "label": "Laufwasserkraft",
-        "value": "408 GWh"
+        "value": "429,2 GWh"
       },
       {
         "label": "Speicher- & Pumpspeicherturbinen",
-        "value": "98,7 GWh"
+        "value": "104,2 GWh"
       },
       {
         "label": "Pumpenergie (Speicherung)",
-        "value": "551,8 GWh"
+        "value": "67,7 GWh"
       },
       {
         "label": "Photovoltaik / Wind",
-        "value": "20,5 / 319,3 GWh"
+        "value": "20,3 / 271,1 GWh"
       },
       {
         "label": "Erneuerbaren-Anteil an der Erzeugung",
-        "value": "62 %"
+        "value": "61 %"
       },
       {
         "label": "Day-Ahead Ø (Min / Max)",
-        "value": "254,75 €/MWh (144,18 / 582,85)"
+        "value": "240,98 €/MWh (144,18 / 400,39)"
       },
       {
         "label": "Stunden mit Negativpreisen",
@@ -84,83 +84,83 @@
       },
       {
         "label": "Netto-Import (7 Tage)",
-        "value": "74,1 GWh"
+        "value": "89 GWh"
       },
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "2 410 MW (38 % der Last)"
+        "value": "2 332 MW (36 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "299,96 €/MWh"
+        "value": "234,19 €/MWh"
       }
     ],
     "totals": {
-      "laufkraftGWh": 408,
-      "speicherGWh": 98.7,
-      "pumpenGWh": 551.8,
-      "pvGWh": 20.5,
-      "windGWh": 319.3,
-      "biomasseGWh": 48.4,
-      "gasGWh": 421.9,
-      "loadGWh": 1372,
-      "renewableGWh": 827.8,
-      "totalGenerationGWh": 1337.4,
-      "renewableSharePercent": 62,
-      "priceAvg": 254.75,
+      "laufkraftGWh": 429.2,
+      "speicherGWh": 104.2,
+      "pumpenGWh": 67.7,
+      "pvGWh": 20.3,
+      "windGWh": 271.1,
+      "biomasseGWh": 48.6,
+      "gasGWh": 415.7,
+      "loadGWh": 1362.2,
+      "renewableGWh": 802,
+      "totalGenerationGWh": 1309.6,
+      "renewableSharePercent": 61,
+      "priceAvg": 240.98,
       "priceMin": 144.18,
-      "priceMax": 582.85,
+      "priceMax": 400.39,
       "negativePriceHours": 0,
-      "netExportGWh": -74.1
+      "netExportGWh": -89
     },
     "newsSources": [
       {
-        "title": "Wein, Wasserkraft und viel Wissen: Womit Österreich in Indien punktet",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObjd1d0Mxdm9mZkNQaF9KRW5IUmZZay0tOXN0Q1l3QXF6eVFES1lOZmtMaFYyUlljMUIwd2d4dFR0bDNfbzF4QTRLVV9Tbm1DNG4zR2o5RjE4eVc0Yi1VTFBBcU9fV1owMVdRc1RFVU9sQUN4aEpPWEx4M0VWb3NuWEhzczFFZGdHNXFxOEQtR2REX0tPX2VEdk9PQjg4bzVUcTFCQUttTHJDS1ZuRVhuTHplclFiWlE4Wk9iZEt0dGI1VFRxZDFqTA?oc=5",
-        "source": "Kurier",
-        "pubDate": "2026-12-16"
+        "title": "Stromausfall-Statistik: SAIDI in Deutschland, Österreich und der Schweiz, mit Zeitreihen, Ursachen und Zählweisen",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RSTh3SE5qa01GSkFRT2k1eHhyMUp6S3JaUG14Mi13dnczNW95M0lQX0pyT01RMjdnTGVIOVJPU1VBOFQya0RVbzV4Z2lmaW9xSlpBR2h3WVJtTjByMnpIVGxMSm1vZ1BkZ01Z?oc=5",
+        "source": "globaloilshock.com",
+        "pubDate": "2026-12-18"
       },
       {
-        "title": "Regen bringt Niederösterreichs Wasserkraft wieder in Schwung",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTW0td0RuWXpJVi02cVhlNHVxQnFYZC1QcDJxcjI5N2hRekVxd3JCUk05UVZycjJOckVCMHdTRlVxYV9CZUlDNFV0Mi1ibGNPSjE1OFFLU0VtdmhXUGJvbE1BUGdyOUxHbHhMcFpudVZJc3BGMi1lUkhxX09waGl3QXh0REt4SWpSRThSMmlxazV0WURnZ2RjcE5B?oc=5",
-        "source": "Ökonews",
-        "pubDate": "2026-12-16"
-      },
-      {
-        "title": "Vorarlbergs Wasserkraft stabilisiert das Stromnetz",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWTk5bFgwWEpFOWlnb0hQdVBLeDg0b09vazZqbDVXeGxGUkVub3lzd3NfNlVGMVIyeS1IUDdTQlZGbWZ6VjM4TDVPai1vTlNlRHFwQzdmLThTVGJPU3V1MEdxaWg1ZkRrY0Z1eWE3aHl4NDZnazhoWmZUQlViZTB0Nk52VEdQTzl3VXF1MW4xbUo3Sjk3QTRrajRzX2YzTkZjYVU5Z3ZGdGJjczhRNXc2TXZMdzVTeUF6cnFrMG1JSQ?oc=5",
+        "title": "Energie-AG-Bilanz: Trockenheit belastet Wasserkraft stark",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaTlvZ3RsOThHNUpILU5UY0FQYmRUR3ljcXA4T2lLYmhVZmstYzNiNmtxMmtSdWN2RUVPMXF6cEdGYUtSQkpsa3c0U1Z2bGFhdU9CeTl4YkpvQjFpRzlxWU1iaWJmNy1RZ091RnVVRHRETXRtS0dHdlR6VGlBMTZtRjJXMlVMWnBkUDdleExCMDkxcFpoTXdMTGpFXzllUGo4Qy1hZmk2Z2lCWEhicFNyVFpvYmFDckFVUi1VZEUtMGRTVXZ6cFZhRFhMVUJMQQ?oc=5",
         "source": "ORF ON",
-        "pubDate": "2026-12-16"
+        "pubDate": "2026-12-17"
       },
       {
-        "title": "EU-Förderbank gewährt Wien Energie Darlehen in Höhe von 400 Mio. Euro für Windparks",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjRSbWJfU3p0MVlpbUE3ZklLTllYMGpUUVBPQ0R5M20tZU05UXpkTnBNS1pqX1MwS1dteHo0RlRWNmlZUmtrcHoxOG44T3M4cWVTeUExNnB6bHRwYUc4MThrbnN6Wl91WTVfczQxclppbF9SUzctVDR3dTloVzZBZDZYbE8yandtU2tRXzMwRGp4bC1TNzBhbXpvLVdoX2gwcHVvSGJqLXZ6dw?oc=5",
-        "source": "DiePresse.com",
-        "pubDate": "2026-12-16"
+        "title": "Österreichische Ichthyol Gesellschaft: Neues Kraftwerk nutzt Wasserkraft der Schwarzlbachquellen",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUFhoNkQ0VHo2OFNHZkxRalNRbjk2QU55SGZ3THNCS2Zqd0ZsdmJrc2c3QWFRellOeEFOUVB1SVhYTkhTalVORXlNRm85UlYwR3MyMXdiS245cnFpbVNkUmJrUWZUUy1HUjZZTDZBamFTR1ZXWUpkcWc5azNQb0JVdGtocmF3QTJRTkRjNDlyUVlqa3d0ZFBYSEI2Qm44eU53RkFNNFVIbnFEZkFFd0tEWQ?oc=5",
+        "source": "MeinBezirk.at",
+        "pubDate": "2026-12-17"
       },
       {
-        "title": "732 Millionen für grünen Strom: Wiener Stadtwerke bauen 16 neue Windparks",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOTNhOTF5cVc3LTBMM0NGdVplZER5VmhRbkg0WXM0amxkX3k4am9LM3NFcjFpY0xRNjljN1ZrY1lYbFo4RVdCbVJKRkc4VjBmejVCZFUyeUZPbGhhdDc1QlhCSGN1X0xRYWhDWEJRVkxsZl92cVVXTEZXSTJLczBJTkRMYVhid2RIeFBncUNUYzRtLXJmSU9sRzZvSGpfUmJ6OGlNeFFMTGw3MjJjZlRsckpSQTZoSGJBOGFVTnNR?oc=5",
-        "source": "5 Minuten",
-        "pubDate": "2026-12-16"
+        "title": "November-Bilanz: Strom aus Wind im Plus, Erzeugung aus Wasserkraft und PV im Minus",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbnB0WGZWMWIteXNJWXQ1RkhQQTIzYU9ISjVYbXoxWm13OEtFRmxIbm1Kdk5WaFBVX2s5VEltenZmdnoyd3RDZ3hPSjI1YUtQWkFZblVBZGIyb3BHcVJUcFVUMTRtNDc5RHR3TFpEQkNXV3lHV3RVdjN5QkNVME95bnhfVk9qRWt4ZnVuRy1OX2VjVGFMeUs0NTlRdTNEeXUwOEladURQQkdZU0pxM09xQUZtMXRSc2NBWXJGenFudUliVmtmSGhsaUN4RHc4T044TlhV?oc=5",
+        "source": "OTS.at",
+        "pubDate": "2026-12-17"
       },
       {
-        "title": "Österreich: Strom soll fossile Energieträger schneller verdrängen",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZzJudjlWS1c4blN2aW9rUEJ1M0M4RVhLcUpSZUZWUHlsdWl3S0ZSLVhiUjM2N1pGd1ctMmRVdHRxX1pERkZFYkJSc2szbmxlU09haVM5TXBuSEtEUGYwekYtVS1YR2IwU25PWkN0RGFyTzQtNXdVQmFHMzZjOVFobTB0alhEdVhvSnhNS0hSc05adVJYRWlBdWN2R0d0UUIzY1VfS3pZMENkck50M01Yb3JWWVYtQUZ3YjFMUVhUaXdSQQ?oc=5",
-        "source": "Energie & Management",
-        "pubDate": "2026-12-16"
+        "title": "EVN steigerte Konzernergebnis um 7,3 Prozent auf 468,4 Millionen Euro",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDM2dTJrM0VwQmE1OTFsWHJMbzd6STd5WXdGeG9rMnlJd3lsTmdTeFhxbml5TTZ4VjFHWXJhNTgzNkZVUXM1eXhUaXZKMndrV2F3VU9DN3lqRWhaazJZSFRPMkFzQ2RNdkVHWDNfdmtDcTFDYWx0a0tGV080dFRTcEMxOVZNTm9PVGlTdktSMjI3YVNTUjBzODl3Vzh6cDd1d1lHMzREWlFQN2x1MklWdU1QNVA?oc=5",
+        "source": "Der Standard",
+        "pubDate": "2026-12-17"
       },
       {
-        "title": "Neue Rechenzentren: Strom für ein zweites Österreich angefragt",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVY5cm9Qa0wyeWlEZ3FNczJPOWEyWE9tRUhGZFByWFpZemp0ZG1wNGotTjg3aUJOSklGenlUdzcwWFdMQ0lsX001SmJTU2tpaUR6bWlXd3JabVN3OEpkcGNlNkRGWnBFd3VzLWpaaWZhanVOeUo1SkY4OS1ZVXY3ZXZiTzJIZEpJOVVxR0Nla251SEJOX08wUDQ2SllRLVJVZFlZMVIxLWRIaU42amc?oc=5",
-        "source": "Kleine Zeitung",
-        "pubDate": "2026-12-16"
+        "title": "Energie AG-Bilanz: Fehlende Wasserkraft drückte das Ergebnis",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEJ3WDloSDZfTGVLMmxvMlZYTVdiZk5oazZNTFBWLVFiUHJaMmRlaEpOaThsUExsdVJxT3NqblVZWlh5Z1Naa2FvQ21zUlpBRkxRbmNUbEJGUnVYRjA4WWR4V3AzS2o5dzl0c1U4cldZSnNIMnZjMXVZRmpNX243UDRjLU1qZHJVUzBnMmRsMkVNSml4ZVZzekpwMWZTQXFFRFlJUTFNZUgxQQ?oc=5",
+        "source": "MeinBezirk.at",
+        "pubDate": "2026-12-17"
       },
       {
-        "title": "Verrückte Strompreise im Großhandel: „Wir haben extrem wenig Reserven“",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXdxOEVfNFg0X3k1MzBpbEhrTzZrNThKRGFRN1F2QjFOS2xMaUVSRHNCcmQ2YTZQdk12MjBNbTdrakJrdjd0TkxRcksxVmFKWFVsZlBsdWJneThGa2N3Q3Z3S3I0UmF1Ym5QUVh3TlB4aWVGQng5VE44TlNvSy15WmNUb0dsQ19NQU9iMDNiOGkyS0lCOU9UbHczSzJ2R2ZlVmVuQm1lTmNPQnpHM1pUdWwtQTZVYWVscll3WEpR?oc=5",
-        "source": "Salzburger Nachrichten",
-        "pubDate": "2026-12-16"
+        "title": "Jahresbilanz 2026 - Energie AG investiert auf Rekordniveau – Wasserkraft schwächelte",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNVIxa01Tb2h3LWo1YWs5ckZCUkp6b0xZNzdEakV6UXlEem95NGc3REcxU0xvOWZQWk9ORXhoV25zSVp6Y0hUVGM3MFRKUzBvMGNxcnBEdHE4Ymw5MFAxTWQwVkxQRWdjWFRxNkgxZDZmdzVZVUo5djBuTmp0VlBCb0F5cWlSTWZtUGpLT2FWRUtPQ3pJWEFqVw?oc=5",
+        "source": "Leadersnet",
+        "pubDate": "2026-12-17"
+      },
+      {
+        "title": "EVN steigert Konzernergebnis auf 468,4 Millionen Euro",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54djJLTV9LVDJkdDZ3Z2JGWGswRzUydXY0aDVoZF9sVURfLXEzcGEyQTRMVkpYeWRsa3A3SWFDQ3dyRHFubkdBb3hUQVdCLUFEVjROMF9feDVNc3JxVVNiQ2ZvUlAxUzU1YmdQQUkzam1UZGZ4aF9ZeXBtMFo4WDA?oc=5",
+        "source": "VOL.AT",
+        "pubDate": "2026-12-17"
       }
     ]
   },
