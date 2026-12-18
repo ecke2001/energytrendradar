@@ -1,5 +1,5 @@
 {
-  "currentPercent": 68,
+  "currentPercent": 71,
   "trend": [
     69,
     72,
@@ -7,7 +7,7 @@
     60,
     54,
     53,
-    50
+    51
   ],
   "daily": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "date": "2026-12-17",
-      "percent": 50
+      "percent": 51
     }
   ]
 }
