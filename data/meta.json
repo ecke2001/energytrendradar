@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-18T05:26:40.329Z",
-  "lastUpdatedFormatted": "18.12.2026, 06:26",
-  "dataAsOf": "2026-12-18T03:30:00.000Z",
+  "lastUpdated": "2026-12-18T12:49:07.743Z",
+  "lastUpdatedFormatted": "18.12.2026, 13:49",
+  "dataAsOf": "2026-12-18T09:30:00.000Z",
   "version": "3.0.0",
   "sources": [
     {
@@ -21,36 +21,37 @@
   "sourceStatus": {
     "generation": {
       "ok": true,
-      "lastAttempt": "2026-12-18T05:26:40.329Z",
-      "lastSuccess": "2026-12-18T05:26:40.329Z",
-      "dataUntil": "2026-12-18T03:30:00.000Z"
+      "lastAttempt": "2026-12-18T12:49:07.743Z",
+      "lastSuccess": "2026-12-18T12:49:07.743Z",
+      "dataUntil": "2026-12-18T09:30:00.000Z"
     },
     "prices": {
       "ok": true,
-      "lastAttempt": "2026-12-18T05:26:40.329Z",
-      "lastSuccess": "2026-12-18T05:26:40.329Z",
-      "dataUntil": "2026-12-18T05:15:00.000Z"
+      "lastAttempt": "2026-12-18T12:49:07.743Z",
+      "lastSuccess": "2026-12-18T12:49:07.743Z",
+      "dataUntil": "2026-12-18T12:45:00.000Z"
     },
     "crossBorder": {
       "ok": true,
-      "lastAttempt": "2026-12-18T05:26:40.329Z",
-      "lastSuccess": "2026-12-18T05:26:40.329Z",
-      "dataUntil": "2026-12-18T03:00:00.000Z"
+      "lastAttempt": "2026-12-18T12:49:07.743Z",
+      "lastSuccess": "2026-12-18T12:49:07.743Z",
+      "dataUntil": "2026-12-18T08:30:00.000Z"
     },
     "weeklyStats": {
       "ok": true,
-      "lastAttempt": "2026-12-18T05:26:40.329Z",
-      "lastSuccess": "2026-12-18T05:26:40.329Z",
+      "lastAttempt": "2026-12-18T12:49:07.743Z",
+      "lastSuccess": "2026-12-18T12:49:07.743Z",
       "dataUntil": "2026-12-17"
     },
     "news": {
-      "ok": true,
-      "lastAttempt": "2026-12-18T05:26:40.329Z",
+      "ok": false,
+      "lastAttempt": "2026-12-18T12:49:07.743Z",
       "lastSuccess": "2026-12-18T05:26:40.329Z",
-      "dataUntil": "2026-12-18"
+      "dataUntil": "2026-12-18",
+      "error": "keine aktuellen Meldungen erhalten"
     }
   },
   "warnings": [
-    "cross-border: Vorzeichen widerspricht der Erzeugungsbilanz (Bilanz -1164 MW, Saldo 1182 MW) – Konvention prüfen"
+    "news: keine aktuellen Meldungen erhalten – letzte gültige Daten bleiben erhalten"
   ]
 }
