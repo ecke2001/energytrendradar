@@ -1,7 +1,7 @@
 {
   "periodStart": "2026-12-12",
   "periodEnd": "2026-12-18",
-  "generatedAt": "2026-12-19T05:16:05.970Z",
+  "generatedAt": "2026-12-19T12:12:34.313Z",
   "days": [
     {
       "date": "2026-12-12",
@@ -20,7 +20,7 @@
       "priceMin": 165.18,
       "priceMax": 303.15,
       "negativePriceHours": 0,
-      "netExportGWh": -2.3
+      "netExportGWh": -2.2
     },
     {
       "date": "2026-12-13",
@@ -115,7 +115,7 @@
       "priceMin": 173.55,
       "priceMax": 299.96,
       "negativePriceHours": 0,
-      "netExportGWh": -33.5
+      "netExportGWh": -33.4
     },
     {
       "date": "2026-12-18",
@@ -153,6 +153,6 @@
     "priceMin": 126.31,
     "priceMax": 400.39,
     "negativePriceHours": 0,
-    "netExportGWh": -80.4
+    "netExportGWh": -80.2
   }
 }

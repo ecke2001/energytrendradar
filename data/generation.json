@@ -1,116 +1,32 @@
 {
   "resolutionMinutes": 15,
   "latestSnapshot": {
-    "timestamp": 1797649200,
-    "date": "2026-12-19T03:00:00.000Z",
-    "laufkraftMW": 2184,
-    "speicherMW": 8,
-    "pumpspeicherPumpenMW": 859,
-    "totalHydroMW": 2192,
-    "loadMW": 5905,
-    "hydroSharePercent": 37,
+    "timestamp": 1797676200,
+    "date": "2026-12-19T10:30:00.000Z",
+    "laufkraftMW": 2358,
+    "speicherMW": 72,
+    "pumpspeicherPumpenMW": 715,
+    "totalHydroMW": 2430,
+    "loadMW": 7579,
+    "hydroSharePercent": 32,
     "renewableSharePercent": 79,
-    "pvMW": 0,
-    "windMW": 3080,
-    "biomasseMW": 304,
-    "totalGenerationMW": 7105
+    "pvMW": 724,
+    "windMW": 3136,
+    "biomasseMW": 296,
+    "totalGenerationMW": 8363
   },
   "series": [
     {
-      "timestamp": 1797476400,
-      "label": "17.12. 04:00",
-      "laufkraft": 2968,
-      "speicher": 109,
-      "pumpspeicherPumpen": 16,
-      "pv": 0,
-      "wind": 451,
-      "biomasse": 296,
-      "gas": 3121,
-      "load": 6537
-    },
-    {
-      "timestamp": 1797480000,
-      "label": "17.12. 05:00",
-      "laufkraft": 2942,
-      "speicher": 611,
-      "pumpspeicherPumpen": 0,
-      "pv": 0,
-      "wind": 372,
-      "biomasse": 296,
-      "gas": 3031,
-      "load": 7175
-    },
-    {
-      "timestamp": 1797483600,
-      "label": "17.12. 06:00",
-      "laufkraft": 3092,
-      "speicher": 1941,
-      "pumpspeicherPumpen": 0,
-      "pv": 0,
-      "wind": 343,
-      "biomasse": 296,
-      "gas": 2957,
-      "load": 8390
-    },
-    {
-      "timestamp": 1797487200,
-      "label": "17.12. 07:00",
-      "laufkraft": 3125,
-      "speicher": 2747,
-      "pumpspeicherPumpen": 0,
-      "pv": 7,
-      "wind": 327,
-      "biomasse": 293,
-      "gas": 2828,
-      "load": 9283
-    },
-    {
-      "timestamp": 1797490800,
-      "label": "17.12. 08:00",
-      "laufkraft": 3108,
-      "speicher": 2712,
-      "pumpspeicherPumpen": 0,
-      "pv": 57,
-      "wind": 302,
-      "biomasse": 292,
-      "gas": 2789,
-      "load": 9651
-    },
-    {
-      "timestamp": 1797494400,
-      "label": "17.12. 09:00",
-      "laufkraft": 3174,
-      "speicher": 2370,
-      "pumpspeicherPumpen": 0,
-      "pv": 266,
-      "wind": 241,
-      "biomasse": 292,
-      "gas": 2928,
-      "load": 9654
-    },
-    {
-      "timestamp": 1797498000,
-      "label": "17.12. 10:00",
-      "laufkraft": 3215,
-      "speicher": 2065,
-      "pumpspeicherPumpen": 0,
-      "pv": 523,
-      "wind": 210,
-      "biomasse": 292,
-      "gas": 3110,
-      "load": 9584
-    },
-    {
       "timestamp": 1797501600,
       "label": "17.12. 11:00",
-      "laufkraft": 3328,
-      "speicher": 1372,
+      "laufkraft": 3399,
+      "speicher": 1326,
       "pumpspeicherPumpen": 0,
-      "pv": 702,
-      "wind": 196,
+      "pv": 744,
+      "wind": 184,
       "biomasse": 292,
-      "gas": 3631,
-      "load": 9513
+      "gas": 3729,
+      "load": 9481
     },
     {
       "timestamp": 1797505200,
@@ -122,7 +38,7 @@
       "wind": 203,
       "biomasse": 292,
       "gas": 3355,
-      "load": 9327
+      "load": 9323
     },
     {
       "timestamp": 1797508800,
@@ -134,7 +50,7 @@
       "wind": 192,
       "biomasse": 292,
       "gas": 3222,
-      "load": 9252
+      "load": 9240
     },
     {
       "timestamp": 1797512400,
@@ -146,7 +62,7 @@
       "wind": 177,
       "biomasse": 292,
       "gas": 3120,
-      "load": 9180
+      "load": 9161
     },
     {
       "timestamp": 1797516000,
@@ -158,7 +74,7 @@
       "wind": 160,
       "biomasse": 292,
       "gas": 3053,
-      "load": 9245
+      "load": 9229
     },
     {
       "timestamp": 1797519600,
@@ -170,7 +86,7 @@
       "wind": 136,
       "biomasse": 292,
       "gas": 3132,
-      "load": 9359
+      "load": 9346
     },
     {
       "timestamp": 1797523200,
@@ -182,7 +98,7 @@
       "wind": 136,
       "biomasse": 292,
       "gas": 3237,
-      "load": 9448
+      "load": 9433
     },
     {
       "timestamp": 1797526800,
@@ -194,7 +110,7 @@
       "wind": 130,
       "biomasse": 296,
       "gas": 3258,
-      "load": 9382
+      "load": 9364
     },
     {
       "timestamp": 1797530400,
@@ -206,7 +122,7 @@
       "wind": 145,
       "biomasse": 296,
       "gas": 3174,
-      "load": 8992
+      "load": 8978
     },
     {
       "timestamp": 1797534000,
@@ -218,7 +134,7 @@
       "wind": 103,
       "biomasse": 296,
       "gas": 3255,
-      "load": 8532
+      "load": 8517
     },
     {
       "timestamp": 1797537600,
@@ -230,7 +146,7 @@
       "wind": 97,
       "biomasse": 299,
       "gas": 3147,
-      "load": 7970
+      "load": 7950
     },
     {
       "timestamp": 1797541200,
@@ -242,7 +158,7 @@
       "wind": 102,
       "biomasse": 300,
       "gas": 3015,
-      "load": 7667
+      "load": 7640
     },
     {
       "timestamp": 1797544800,
@@ -254,7 +170,7 @@
       "wind": 133,
       "biomasse": 300,
       "gas": 2958,
-      "load": 7180
+      "load": 7148
     },
     {
       "timestamp": 1797548400,
@@ -559,50 +475,134 @@
     {
       "timestamp": 1797638400,
       "label": "19.12. 01:00",
-      "laufkraft": 1885,
+      "laufkraft": 1898,
       "speicher": 6,
       "pumpspeicherPumpen": 951,
       "pv": 0,
       "wind": 3461,
       "biomasse": 304,
-      "gas": 1089,
+      "gas": 1097,
       "load": 6137
     },
     {
       "timestamp": 1797642000,
       "label": "19.12. 02:00",
-      "laufkraft": 1990,
+      "laufkraft": 1959,
       "speicher": 7,
       "pumpspeicherPumpen": 1025,
       "pv": 0,
-      "wind": 3297,
+      "wind": 3299,
       "biomasse": 304,
-      "gas": 1247,
-      "load": 6033
+      "gas": 1230,
+      "load": 5999
     },
     {
       "timestamp": 1797645600,
       "label": "19.12. 03:00",
-      "laufkraft": 1950,
+      "laufkraft": 1957,
       "speicher": 6,
       "pumpspeicherPumpen": 1184,
       "pv": 0,
       "wind": 3225,
       "biomasse": 304,
-      "gas": 1246,
+      "gas": 1250,
       "load": 5894
     },
     {
       "timestamp": 1797649200,
       "label": "19.12. 04:00",
-      "laufkraft": 2184,
-      "speicher": 8,
-      "pumpspeicherPumpen": 859,
+      "laufkraft": 2020,
+      "speicher": 10,
+      "pumpspeicherPumpen": 803,
       "pv": 0,
-      "wind": 3080,
+      "wind": 2971,
       "biomasse": 304,
-      "gas": 1407,
-      "load": 5905
+      "gas": 1298,
+      "load": 5946
+    },
+    {
+      "timestamp": 1797652800,
+      "label": "19.12. 05:00",
+      "laufkraft": 2052,
+      "speicher": 12,
+      "pumpspeicherPumpen": 589,
+      "pv": 0,
+      "wind": 2909,
+      "biomasse": 302,
+      "gas": 1349,
+      "load": 6227
+    },
+    {
+      "timestamp": 1797656400,
+      "label": "19.12. 06:00",
+      "laufkraft": 2084,
+      "speicher": 8,
+      "pumpspeicherPumpen": 167,
+      "pv": 0,
+      "wind": 2857,
+      "biomasse": 300,
+      "gas": 1502,
+      "load": 6594
+    },
+    {
+      "timestamp": 1797660000,
+      "label": "19.12. 07:00",
+      "laufkraft": 2259,
+      "speicher": 195,
+      "pumpspeicherPumpen": 0,
+      "pv": 7,
+      "wind": 2820,
+      "biomasse": 298,
+      "gas": 1563,
+      "load": 7016
+    },
+    {
+      "timestamp": 1797663600,
+      "label": "19.12. 08:00",
+      "laufkraft": 2284,
+      "speicher": 171,
+      "pumpspeicherPumpen": 0,
+      "pv": 72,
+      "wind": 2995,
+      "biomasse": 295,
+      "gas": 1582,
+      "load": 7350
+    },
+    {
+      "timestamp": 1797667200,
+      "label": "19.12. 09:00",
+      "laufkraft": 2119,
+      "speicher": 101,
+      "pumpspeicherPumpen": 83,
+      "pv": 290,
+      "wind": 3026,
+      "biomasse": 292,
+      "gas": 1486,
+      "load": 7565
+    },
+    {
+      "timestamp": 1797670800,
+      "label": "19.12. 10:00",
+      "laufkraft": 2073,
+      "speicher": 42,
+      "pumpspeicherPumpen": 245,
+      "pv": 505,
+      "wind": 3175,
+      "biomasse": 293,
+      "gas": 1466,
+      "load": 7663
+    },
+    {
+      "timestamp": 1797674400,
+      "label": "19.12. 11:00",
+      "laufkraft": 2269,
+      "speicher": 84,
+      "pumpspeicherPumpen": 717,
+      "pv": 672,
+      "wind": 3145,
+      "biomasse": 296,
+      "gas": 1593,
+      "load": 7578
     }
   ]
 }
