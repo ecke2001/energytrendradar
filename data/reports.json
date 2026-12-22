@@ -1,5 +1,170 @@
 [
   {
+    "id": "report-2026-kw52",
+    "weekNumber": 52,
+    "year": 2026,
+    "title": "Wochenbericht KW 52/2026: Wasserkraft 551 GWh, Spotpreis Ø 217,69 €/MWh",
+    "dateGenerated": "2026-12-22",
+    "executiveSummary": "Im Zeitraum 15.12.2026–21.12.2026 erzeugten Österreichs Wasserkraftwerke 550,9 GWh – davon 455,9 GWh aus Laufwasserkraft und 95 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 63 %. Der Day-Ahead-Preis lag im Schnitt bei 217,69 €/MWh (Spanne 126,31 bis 310,05 €/MWh). Österreich war in Summe Netto-Importeur (103,3 GWh). Gegenüber dem Vorbericht: Wasserkraft -2 %, Spotpreis-Durchschnitt -4 %.",
+    "austriaHighlights": [
+      "Laufwasserkraft: 455,9 GWh, Tageswerte zwischen 51,7 GWh (19.12.2026) und 77,1 GWh (15.12.2026).",
+      "Spotmarkt: teuerster Tag 15.12.2026 (Ø 254,92 €/MWh), günstigster Tag 19.12.2026 (Ø 181,42 €/MWh).",
+      "Photovoltaik lieferte 19,6 GWh, Windkraft 232,1 GWh, Gaskraftwerke 387,3 GWh bei einem Verbrauch von 1 311,5 GWh.",
+      "Grenzflüsse aktuell: Saldo -1 774 MW (Netto-Import); größter Einzelfluss: Tschechien -1 878 MW (Import)."
+    ],
+    "internationalHighlights": [
+      "Kroatien: Geplante KI-Gigafabrik braucht erneuerbaren Strom (energiezukunft, 21.12.2026)",
+      "Windenergie und Stromerzeugung in Deutschland (Windbranche.de, 19.12.2026)",
+      "Deutschland genehmigt Großspeicher bei Pulverdingen (KarloBag.eu, 19.12.2026)"
+    ],
+    "hydroDeepDive": {
+      "laufkraftTrend": "Im Mittel 65,1 GWh pro Tag (≈ 2 714 MW). Zweite gegenüber erster Wochenhälfte: -20 % – sinkende Wasserführung.",
+      "pumpspeicherStatus": "Turbinenbetrieb 95 GWh, Pumpbetrieb 43,6 GWh. Die Preisspanne von 183,74 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 455,9 GWh gegenüber 448,2 GWh im Vorbericht (+2 %).",
+      "projektUpdates": [
+        "EIB-Finanzierung für Windkraft-Ausbau (Vienna Offices, 21.12.2026)",
+        "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)",
+        "Lebensräume erhalten, nicht verbauen: Kraftwerke oder Naturschutz? (MeinBezirk.at, 20.12.2026)"
+      ]
+    },
+    "strategicTips": [
+      {
+        "topic": "Preisspitzen bedienen",
+        "recommendation": "Bei einer Preisspanne von 183,74 €/MWh (Minimum 126,31, Maximum 310,05 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
+        "targetGroup": "Erzeuger"
+      },
+      {
+        "topic": "Wert von Flexibilität",
+        "recommendation": "Preisspanne 183,74 €/MWh und 43,6 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "targetGroup": "Investoren"
+      },
+      {
+        "topic": "Grenzkuppelstellen beobachten",
+        "recommendation": "Österreich war Netto-Importeur (103,3 GWh). Größter aktueller Fluss: Tschechien (-1 878 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "targetGroup": "Netzbetreiber"
+      }
+    ],
+    "periodStart": "2026-12-15",
+    "periodEnd": "2026-12-21",
+    "dataAsOf": "2026-12-21T21:30:00.000Z",
+    "generatedAt": "2026-12-22T00:38:41.742Z",
+    "generatedBy": "data",
+    "keyFigures": [
+      {
+        "label": "Wasserkraft gesamt (7 Tage)",
+        "value": "550,9 GWh"
+      },
+      {
+        "label": "Laufwasserkraft",
+        "value": "455,9 GWh"
+      },
+      {
+        "label": "Speicher- & Pumpspeicherturbinen",
+        "value": "95 GWh"
+      },
+      {
+        "label": "Pumpenergie (Speicherung)",
+        "value": "43,6 GWh"
+      },
+      {
+        "label": "Photovoltaik / Wind",
+        "value": "19,6 / 232,1 GWh"
+      },
+      {
+        "label": "Erneuerbaren-Anteil an der Erzeugung",
+        "value": "63 %"
+      },
+      {
+        "label": "Day-Ahead Ø (Min / Max)",
+        "value": "217,69 €/MWh (126,31 / 310,05)"
+      },
+      {
+        "label": "Stunden mit Negativpreisen",
+        "value": "0 h"
+      },
+      {
+        "label": "Netto-Import (7 Tage)",
+        "value": "103,3 GWh"
+      },
+      {
+        "label": "Momentaufnahme Wasserkraft",
+        "value": "3 017 MW (41 % der Last)"
+      },
+      {
+        "label": "Momentaufnahme Spotpreis",
+        "value": "145,30 €/MWh"
+      }
+    ],
+    "totals": {
+      "laufkraftGWh": 455.9,
+      "speicherGWh": 95,
+      "pumpenGWh": 43.6,
+      "pvGWh": 19.6,
+      "windGWh": 232.1,
+      "biomasseGWh": 49.4,
+      "gasGWh": 387.3,
+      "loadGWh": 1311.5,
+      "renewableGWh": 790.8,
+      "totalGenerationGWh": 1259.4,
+      "renewableSharePercent": 63,
+      "priceAvg": 217.69,
+      "priceMin": 126.31,
+      "priceMax": 310.05,
+      "negativePriceHours": 0,
+      "netExportGWh": -103.3
+    },
+    "newsSources": [
+      {
+        "title": "EIB-Finanzierung für Windkraft-Ausbau",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeU9qWlpnNEx5OWc3cXRtanI1U0V4XzZEczFDYVR4OHpUZUhzSFVmSVZLSkhfRU1pcHFDYjFhQlpYVmdyRHp0UUFUc0o0SFVvVlEwVEptMmliSUdkN0lmNjEwUkx0YkdsUnE3eDU3c3kyaDkzOVB4NWFYU1RrZEFuNklvekdMTEdKQ2ZN?oc=5",
+        "source": "Vienna Offices",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "Aktuelle APG-Zahlen - Österreichs Stromimportsaldo steigt auf 8,35 Terawattstunden",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzUwcEYzaFpEM1czUzREb0RESDhLSC1FVVpYN1d6dzVQcmhFU2ZDNVFENjRJUnV1T3RhRFdzN1ZFX2M5azUweHg1YjcwQzhHZTFsX2p2aVYzN3BHYlU5YXE1cFd1bWpJS1lyb2dpbFBqN19ialVjeEo3VDlOSHJ6TC1mX29IR0dNZW1FbWdUVEgzQVJZMDZjU3JLSTJDcG4tVXVMNjFR?oc=5",
+        "source": "Leadersnet",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "„Strom ist das neue Gold“",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uSGc4N19iY2lVbHFLVzNrS3duZFpwa0l4Q2YyUkhRdVQ3SktpNGlMd3g0Q0xsXzd4RS1hbkl1MGtfc3N2RnZlaXBYRkFNRGw4M2JtbF9ZR0h0QUU4R2tXY0RPbm12ZWN4YjJuR05iaU5ZOTRBRUk1Rg?oc=5",
+        "source": "Energynewsmagazine",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVJ0Ry1wVzRKbEdFUmUtYm1BeXI1VDFCUGwxQ1VnSzZUUFZoMngycktiWEVCWHJ3UDltYVM2MUZzS0laaGsyLVdWYUJIVEZyWWJXNW9uaURiOE5JSGFJTzZoZHVXYTBGOVV1OFlFUnVEYmR3RERTcWx6TXZCSFh3UVlfclp5Qjg?oc=5",
+        "source": "AktienCheck.de",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "Wasserrechtsgesetz: Kein Neubau ohne ökologischen Nutzen",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVi15cjVUUFJ3TTkwb2tMRFhPaWNHel82dFE5MjdlMVRPT3hielVXYm9xbG1kR1Nsc2RZZGRPWlQ0RzgwZHlhWWcwNURwLS05MjNPaXFrdVR1aTE2ZWRfNUVCcklLWHFSV0tjakxTa2dVNVNNdUxhemFDTlYwMkpEY3RUV1g4Vm9HUDFOeS0xazhibXNi?oc=5",
+        "source": "Pressefeuer",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "E-Control: Neue Stromnetzentgelte ab 2027: Haushalte profitieren im Österreichschnitt – regionale Unterschiede bleiben",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR3JWZkZBaHVaaXhpandkSjEyQ19KQXBGTjBNSjgxOGZKUXRyRGtWZkhuV0J2S09oOFhHOVRCaUxDcEdmSklGa09UUk5OcE5oRkdMTEwwWnN0V0w4ZmZpdVVKd0NBMHlIMms4LTVoemh0OUp0VjBCcm9QaTBpYWR0c3h6aG1nSk5sZE5lM3hoN2dwYnE5dEdGdGVpRlpGbmI0cmJPejlzUm02MHlHYW1HNEswelBsTWNfQVlaRDNjLXBnTFN1bjIycHowSC1BZ1FIOE9EcklfRDNHYkl6WFc2V2VYYVlmRm9VdkFJV0Fva1Rkbm5kZHdQMWJPUl9ZeFNxT3c?oc=5",
+        "source": "OTS.at",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "Strom-Netzentgelte sinken 2027 im Schnitt um 3,8 Prozent",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM1ZYazM0NXV2LVJiQlhiWXRiRkFNUEdmOUV1dmtUSTlMUTdpZWR5UUthcVgwR3MxN1BjMEppbkJnMEdESmwtenZmZWt4eVhidVBXYU5ma3lfTVJIVmxFUU5HUmVYZzRVOGtjWm9oM1V6R1VzSWE2cVktU0dfbzIzRGo4S2JNaHY0MGt5emlpUTFZZnFvbE5TUURldTRMT0tmOEtV?oc=5",
+        "source": "Kurier",
+        "pubDate": "2026-12-21"
+      },
+      {
+        "title": "Netzentgelte jetzt fix: Wo Strom in Österreich teurer und wo er billiger wird",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmRpV3pzSVFKejZNWXl5X19iVHF6YzhFN2U1MjNESWdmY3dSNWNGY05YTng4cjZkN2s5X2xKZnZjdW1NVUEwSmJoLXVlWkZlWm9VcW56NWZVckg3V2dVYVBPSFQtOVlna05sNmMtRGlqVEp5YkxaU0h3aEd0clZrQjgyOXNCUnVZOXp4ZDFHMm9nWnMybi1YSm5uZ1UtcFlfdUR0eWRpUUtCNjZsa3YwSzNGbkJnc3ZZbTVITnZVbUwyQQ?oc=5",
+        "source": "5 Minuten",
+        "pubDate": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "report-2026-kw51",
     "weekNumber": 51,
     "year": 2026,
