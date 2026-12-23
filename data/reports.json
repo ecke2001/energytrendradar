@@ -3,14 +3,14 @@
     "id": "report-2026-kw52",
     "weekNumber": 52,
     "year": 2026,
-    "title": "Wochenbericht KW 52/2026: Wasserkraft 473 GWh, Spotpreis Ø 211,49 €/MWh",
+    "title": "Wochenbericht KW 52/2026: Wasserkraft 566 GWh, Spotpreis Ø 207,23 €/MWh",
     "dateGenerated": "2026-12-23",
-    "executiveSummary": "Im Zeitraum 16.12.2026–21.12.2026 erzeugten Österreichs Wasserkraftwerke 472,8 GWh – davon 389 GWh aus Laufwasserkraft und 83,8 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 65 %. Der Day-Ahead-Preis lag im Schnitt bei 211,49 €/MWh (Spanne 126,31 bis 303,67 €/MWh). Österreich war in Summe Netto-Importeur (91,2 GWh). Gegenüber dem Vorbericht: Wasserkraft -16 %, Spotpreis-Durchschnitt -6 %.",
+    "executiveSummary": "Im Zeitraum 16.12.2026–22.12.2026 erzeugten Österreichs Wasserkraftwerke 565,9 GWh – davon 454,7 GWh aus Laufwasserkraft und 111,2 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 63 %. Der Day-Ahead-Preis lag im Schnitt bei 207,23 €/MWh (Spanne 126,31 bis 303,67 €/MWh). Österreich war in Summe Netto-Importeur (120,5 GWh). Gegenüber dem Vorbericht: Wasserkraft 0 %, Spotpreis-Durchschnitt -8 %.",
     "austriaHighlights": [
-      "Laufwasserkraft: 389 GWh, Tageswerte zwischen 53,3 GWh (19.12.2026) und 76,3 GWh (17.12.2026).",
+      "Laufwasserkraft: 454,7 GWh, Tageswerte zwischen 53,3 GWh (19.12.2026) und 76,3 GWh (17.12.2026).",
       "Spotmarkt: teuerster Tag 16.12.2026 (Ø 254,80 €/MWh), günstigster Tag 19.12.2026 (Ø 181,42 €/MWh).",
-      "Photovoltaik lieferte 17,2 GWh, Windkraft 223,1 GWh, Gaskraftwerke 308,9 GWh bei einem Verbrauch von 1 117,2 GWh.",
-      "Grenzflüsse aktuell: Saldo +102 MW (Netto-Export); größter Einzelfluss: Tschechien -1 416 MW (Import)."
+      "Photovoltaik lieferte 21,6 GWh, Windkraft 230 GWh, Gaskraftwerke 355,7 GWh bei einem Verbrauch von 1 309 GWh.",
+      "Grenzflüsse aktuell: Saldo -1 175 MW (Netto-Import); größter Einzelfluss: Tschechien -1 350 MW (Import)."
     ],
     "internationalHighlights": [
       "Wasserstoff: Kommission kommt der Industrie entgegen (Table.Briefings, 22.12.2026)",
@@ -18,9 +18,9 @@
       "Kroatien: Geplante KI-Gigafabrik braucht erneuerbaren Strom (energiezukunft, 21.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Im Mittel 64,8 GWh pro Tag (≈ 2 701 MW). Zweite gegenüber erster Wochenhälfte: -11 % – sinkende Wasserführung.",
-      "pumpspeicherStatus": "Turbinenbetrieb 83,8 GWh, Pumpbetrieb 43,5 GWh. Die Preisspanne von 177,36 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
-      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 389 GWh gegenüber 448,2 GWh im Vorbericht (-13 %).",
+      "laufkraftTrend": "Im Mittel 65 GWh pro Tag (≈ 2 707 MW). Zweite gegenüber erster Wochenhälfte: -5 % – weitgehend stabil.",
+      "pumpspeicherStatus": "Turbinenbetrieb 111,2 GWh, Pumpbetrieb 44,4 GWh. Die Preisspanne von 177,36 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 454,7 GWh gegenüber 448,2 GWh im Vorbericht (+1 %).",
       "projektUpdates": [
         "EIB-Finanzierung für Windkraft-Ausbau (Vienna Offices, 21.12.2026)",
         "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)",
@@ -35,48 +35,48 @@
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 177,36 €/MWh und 43,5 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 177,36 €/MWh und 44,4 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Österreich war Netto-Importeur (91,2 GWh). Größter aktueller Fluss: Tschechien (-1 416 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Österreich war Netto-Importeur (120,5 GWh). Größter aktueller Fluss: Tschechien (-1 350 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
     "periodStart": "2026-12-16",
-    "periodEnd": "2026-12-21",
-    "dataAsOf": "2026-12-22T20:15:00.000Z",
-    "generatedAt": "2026-12-22T23:09:45.790Z",
+    "periodEnd": "2026-12-22",
+    "dataAsOf": "2026-12-23T03:45:00.000Z",
+    "generatedAt": "2026-12-23T06:03:23.946Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Wasserkraft gesamt (7 Tage)",
-        "value": "472,8 GWh"
+        "value": "565,9 GWh"
       },
       {
         "label": "Laufwasserkraft",
-        "value": "389 GWh"
+        "value": "454,7 GWh"
       },
       {
         "label": "Speicher- & Pumpspeicherturbinen",
-        "value": "83,8 GWh"
+        "value": "111,2 GWh"
       },
       {
         "label": "Pumpenergie (Speicherung)",
-        "value": "43,5 GWh"
+        "value": "44,4 GWh"
       },
       {
         "label": "Photovoltaik / Wind",
-        "value": "17,2 / 223,1 GWh"
+        "value": "21,6 / 230 GWh"
       },
       {
         "label": "Erneuerbaren-Anteil an der Erzeugung",
-        "value": "65 %"
+        "value": "63 %"
       },
       {
         "label": "Day-Ahead Ø (Min / Max)",
-        "value": "211,49 €/MWh (126,31 / 303,67)"
+        "value": "207,23 €/MWh (126,31 / 303,67)"
       },
       {
         "label": "Stunden mit Negativpreisen",
@@ -84,34 +84,34 @@
       },
       {
         "label": "Netto-Import (7 Tage)",
-        "value": "91,2 GWh"
+        "value": "120,5 GWh"
       },
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "4 488 MW (59 % der Last)"
+        "value": "2 348 MW (37 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "195,34 €/MWh"
+        "value": "182,34 €/MWh"
       }
     ],
     "totals": {
-      "laufkraftGWh": 389,
-      "speicherGWh": 83.8,
-      "pumpenGWh": 43.5,
-      "pvGWh": 17.2,
-      "windGWh": 223.1,
-      "biomasseGWh": 42.8,
-      "gasGWh": 308.9,
-      "loadGWh": 1117.2,
-      "renewableGWh": 703,
-      "totalGenerationGWh": 1082.3,
-      "renewableSharePercent": 65,
-      "priceAvg": 211.49,
+      "laufkraftGWh": 454.7,
+      "speicherGWh": 111.2,
+      "pumpenGWh": 44.4,
+      "pvGWh": 21.6,
+      "windGWh": 230,
+      "biomasseGWh": 49.9,
+      "gasGWh": 355.7,
+      "loadGWh": 1309,
+      "renewableGWh": 788.8,
+      "totalGenerationGWh": 1243.6,
+      "renewableSharePercent": 63,
+      "priceAvg": 207.23,
       "priceMin": 126.31,
       "priceMax": 303.67,
       "negativePriceHours": 0,
-      "netExportGWh": -91.2
+      "netExportGWh": -120.5
     },
     "newsSources": [
       {
