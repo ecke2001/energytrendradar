@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T06:08:38.893Z",
-  "lastUpdatedFormatted": "24.12.2026, 07:08",
+  "lastUpdated": "2026-12-24T13:56:03.740Z",
+  "lastUpdatedFormatted": "24.12.2026, 14:56",
   "dataAsOf": "2026-12-23T20:15:00.000Z",
   "version": "3.0.0",
   "sources": [
@@ -21,43 +21,45 @@
   "sourceStatus": {
     "generation": {
       "ok": false,
-      "lastAttempt": "2026-12-24T06:08:38.893Z",
+      "lastAttempt": "2026-12-24T13:56:03.740Z",
       "lastSuccess": "2026-12-23T22:58:48.212Z",
       "dataUntil": "2026-12-23T20:15:00.000Z",
       "error": "HTTP 503"
     },
     "prices": {
       "ok": false,
-      "lastAttempt": "2026-12-24T06:08:38.893Z",
+      "lastAttempt": "2026-12-24T13:56:03.740Z",
       "lastSuccess": "2026-12-23T22:58:48.212Z",
       "dataUntil": "2026-12-23T22:45:00.000Z",
       "error": "HTTP 503"
     },
     "crossBorder": {
       "ok": false,
-      "lastAttempt": "2026-12-24T06:08:38.893Z",
+      "lastAttempt": "2026-12-24T13:56:03.740Z",
       "lastSuccess": "2026-12-23T22:58:48.212Z",
       "dataUntil": "2026-12-23T21:00:00.000Z",
       "error": "HTTP 503"
     },
     "weeklyStats": {
       "ok": false,
-      "lastAttempt": "2026-12-24T06:08:38.893Z",
+      "lastAttempt": "2026-12-24T13:56:03.740Z",
       "lastSuccess": "2026-12-23T22:58:48.212Z",
       "dataUntil": "2026-12-22",
       "error": "HTTP 503"
     },
     "news": {
-      "ok": true,
-      "lastAttempt": "2026-12-24T06:08:38.893Z",
+      "ok": false,
+      "lastAttempt": "2026-12-24T13:56:03.740Z",
       "lastSuccess": "2026-12-24T06:08:38.893Z",
-      "dataUntil": "2026-12-23"
+      "dataUntil": "2026-12-23",
+      "error": "keine aktuellen Meldungen erhalten"
     }
   },
   "warnings": [
     "generation: HTTP 503 – letzte gültige Daten bleiben erhalten",
     "prices: HTTP 503 – letzte gültige Daten bleiben erhalten",
     "crossBorder: HTTP 503 – letzte gültige Daten bleiben erhalten",
-    "weeklyStats: HTTP 503 – letzte gültige Daten bleiben erhalten"
+    "weeklyStats: HTTP 503 – letzte gültige Daten bleiben erhalten",
+    "news: keine aktuellen Meldungen erhalten – letzte gültige Daten bleiben erhalten"
   ]
 }
