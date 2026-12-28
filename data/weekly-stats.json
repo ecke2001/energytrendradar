@@ -1,27 +1,8 @@
 {
-  "periodStart": "2026-12-20",
+  "periodStart": "2026-12-21",
   "periodEnd": "2026-12-26",
-  "generatedAt": "2026-12-27T22:18:16.252Z",
+  "generatedAt": "2026-12-28T06:39:59.209Z",
   "days": [
-    {
-      "date": "2026-12-20",
-      "laufkraftGWh": 55.9,
-      "speicherGWh": 2.6,
-      "pumpenGWh": 16.2,
-      "pvGWh": 1.9,
-      "windGWh": 73.1,
-      "biomasseGWh": 7.2,
-      "gasGWh": 36.4,
-      "loadGWh": 157,
-      "renewableGWh": 140.6,
-      "totalGenerationGWh": 180.1,
-      "renewableSharePercent": 78,
-      "priceAvg": 190.62,
-      "priceMin": 161.72,
-      "priceMax": 240.63,
-      "negativePriceHours": 0,
-      "netExportGWh": 8.5
-    },
     {
       "date": "2026-12-21",
       "laufkraftGWh": 73.5,
@@ -138,21 +119,21 @@
     }
   ],
   "totals": {
-    "laufkraftGWh": 508.6,
-    "speicherGWh": 66.2,
-    "pumpenGWh": 66.2,
-    "pvGWh": 17.6,
-    "windGWh": 216.5,
-    "biomasseGWh": 50,
-    "gasGWh": 246.9,
-    "loadGWh": 1225.4,
-    "renewableGWh": 817.5,
-    "totalGenerationGWh": 1126.6,
-    "renewableSharePercent": 73,
-    "priceAvg": 161.78,
+    "laufkraftGWh": 452.7,
+    "speicherGWh": 63.6,
+    "pumpenGWh": 50,
+    "pvGWh": 15.7,
+    "windGWh": 143.4,
+    "biomasseGWh": 42.8,
+    "gasGWh": 210.5,
+    "loadGWh": 1068.4,
+    "renewableGWh": 676.9,
+    "totalGenerationGWh": 946.5,
+    "renewableSharePercent": 72,
+    "priceAvg": 156.97,
     "priceMin": 52.75,
-    "priceMax": 240.63,
+    "priceMax": 234.18,
     "negativePriceHours": 0,
-    "netExportGWh": -146.5
+    "netExportGWh": -155
   }
 }
