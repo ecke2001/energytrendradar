@@ -3,79 +3,80 @@
     "id": "report-2026-kw52",
     "weekNumber": 52,
     "year": 2026,
-    "title": "Wochenbericht KW 52/2026: Wasserkraft 578 GWh, Spotpreis Ø 161,78 €/MWh",
-    "dateGenerated": "2026-12-27",
-    "executiveSummary": "Im Zeitraum 20.12.2026–26.12.2026 erzeugten Österreichs Wasserkraftwerke 577,7 GWh – davon 514,6 GWh aus Laufwasserkraft und 63,1 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 73 %. Der Day-Ahead-Preis lag im Schnitt bei 161,78 €/MWh (Spanne 52,75 bis 240,63 €/MWh). Österreich war in Summe Netto-Importeur (146,5 GWh). Gegenüber dem Vorbericht: Wasserkraft +3 %, Spotpreis-Durchschnitt -28 %.",
+    "title": "Wochenbericht KW 52/2026: Wasserkraft 516 GWh, Spotpreis Ø 156,97 €/MWh",
+    "dateGenerated": "2026-12-28",
+    "executiveSummary": "Im Zeitraum 21.12.2026–26.12.2026 erzeugten Österreichs Wasserkraftwerke 516,3 GWh – davon 452,7 GWh aus Laufwasserkraft und 63,6 GWh aus Speicher- und Pumpspeicherturbinen. Der Erneuerbaren-Anteil an der Stromerzeugung lag bei 72 %. Der Day-Ahead-Preis lag im Schnitt bei 156,97 €/MWh (Spanne 52,75 bis 234,18 €/MWh). Österreich war in Summe Netto-Importeur (155 GWh). Gegenüber dem Vorbericht: Wasserkraft -8 %, Spotpreis-Durchschnitt -31 %.",
     "austriaHighlights": [
-      "Laufwasserkraft: 514,6 GWh, Tageswerte zwischen 55,9 GWh (20.12.2026) und 98,3 GWh (26.12.2026).",
+      "Laufwasserkraft: 452,7 GWh, Tageswerte zwischen 63 GWh (24.12.2026) und 92,3 GWh (26.12.2026).",
       "Spotmarkt: teuerster Tag 21.12.2026 (Ø 198,65 €/MWh), günstigster Tag 26.12.2026 (Ø 95,73 €/MWh).",
-      "Photovoltaik lieferte 17,9 GWh, Windkraft 216,5 GWh, Gaskraftwerke 242,8 GWh bei einem Verbrauch von 1 225,4 GWh.",
-      "Grenzflüsse aktuell: Saldo +604 MW (Netto-Export); größter Einzelfluss: Ungarn +1 182 MW (Export)."
+      "Photovoltaik lieferte 15,7 GWh, Windkraft 143,4 GWh, Gaskraftwerke 210,5 GWh bei einem Verbrauch von 1 068,4 GWh.",
+      "Grenzflüsse aktuell: Saldo +2 013 MW (Netto-Export); größter Einzelfluss: Ungarn +1 730 MW (Export)."
     ],
     "internationalHighlights": [
       "Wie hart trifft die Energiekrise Deutschland? Aktuelle Energiepreise im Überblick (FAZ, 24.12.2026)",
-      "Wasserstoff: Kommission kommt der Industrie entgegen (Table.Briefings, 22.12.2026)",
-      "EU verschiebt Kriterien für erneuerbaren Wasserstoff (energate messenger, 22.12.2026)"
+      "Finanzleasingunternehmen steigt mit 800 Millionen Yuan in die Energiespeicherbranche ein: Warum investieren Finanzinstitute massiv in das Energiespeicher-Geschäft? (36Kr, 23.12.2026)",
+      "Wasserstoff: Kommission kommt der Industrie entgegen (Table.Briefings, 22.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Im Mittel 73,5 GWh pro Tag (≈ 3 063 MW). Zweite gegenüber erster Wochenhälfte: +27 % – steigende Wasserführung.",
-      "pumpspeicherStatus": "Turbinenbetrieb 63,1 GWh, Pumpbetrieb 65,8 GWh. Die Preisspanne von 187,88 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
-      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 514,6 GWh gegenüber 448,2 GWh im Vorbericht (+15 %).",
+      "laufkraftTrend": "Im Mittel 75,5 GWh pro Tag (≈ 3 144 MW). Zweite gegenüber erster Wochenhälfte: +18 % – steigende Wasserführung.",
+      "pumpspeicherStatus": "Turbinenbetrieb 63,6 GWh, Pumpbetrieb 50 GWh. Die Preisspanne von 181,43 €/MWh ist der zentrale Arbitrage-Indikator für Pumpspeicher.",
+      "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung: 452,7 GWh gegenüber 448,2 GWh im Vorbericht (+1 %).",
       "projektUpdates": [
         "Wirtschaft in der Region: Energiegemeinschaft aus Hermagor ist Vorzeigeprojekt in Wien (MeinBezirk.at, 27.12.2026)",
-        "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)"
+        "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)",
+        "Finanzleasingunternehmen steigt mit 800 Millionen Yuan in die Energiespeicherbranche ein: Warum investieren Finanzinstitute massiv in das Energiespeicher-Geschäft? (36Kr, 23.12.2026)"
       ]
     },
     "strategicTips": [
       {
         "topic": "Preisspitzen bedienen",
-        "recommendation": "Bei einer Preisspanne von 187,88 €/MWh (Minimum 52,75, Maximum 240,63 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
+        "recommendation": "Bei einer Preisspanne von 181,43 €/MWh (Minimum 52,75, Maximum 234,18 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
         "targetGroup": "Erzeuger"
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 187,88 €/MWh und 65,8 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 181,43 €/MWh und 50 GWh Pumpenergie im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Österreich war Netto-Importeur (146,5 GWh). Größter aktueller Fluss: Ungarn (+1 182 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Österreich war Netto-Importeur (155 GWh). Größter aktueller Fluss: Ungarn (+1 730 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-12-20",
+    "periodStart": "2026-12-21",
     "periodEnd": "2026-12-26",
-    "dataAsOf": "2026-12-27T11:00:00.000Z",
-    "generatedAt": "2026-12-27T13:21:46.781Z",
+    "dataAsOf": "2026-12-27T19:45:00.000Z",
+    "generatedAt": "2026-12-28T22:32:07.021Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Wasserkraft gesamt (7 Tage)",
-        "value": "577,7 GWh"
+        "value": "516,3 GWh"
       },
       {
         "label": "Laufwasserkraft",
-        "value": "514,6 GWh"
+        "value": "452,7 GWh"
       },
       {
         "label": "Speicher- & Pumpspeicherturbinen",
-        "value": "63,1 GWh"
+        "value": "63,6 GWh"
       },
       {
         "label": "Pumpenergie (Speicherung)",
-        "value": "65,8 GWh"
+        "value": "50 GWh"
       },
       {
         "label": "Photovoltaik / Wind",
-        "value": "17,9 / 216,5 GWh"
+        "value": "15,7 / 143,4 GWh"
       },
       {
         "label": "Erneuerbaren-Anteil an der Erzeugung",
-        "value": "73 %"
+        "value": "72 %"
       },
       {
         "label": "Day-Ahead Ø (Min / Max)",
-        "value": "161,78 €/MWh (52,75 / 240,63)"
+        "value": "156,97 €/MWh (52,75 / 234,18)"
       },
       {
         "label": "Stunden mit Negativpreisen",
@@ -83,36 +84,54 @@
       },
       {
         "label": "Netto-Import (7 Tage)",
-        "value": "146,5 GWh"
+        "value": "155 GWh"
       },
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "3 636 MW (53 % der Last)"
+        "value": "3 867 MW (58 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "72,23 €/MWh"
+        "value": "78,07 €/MWh"
       }
     ],
     "totals": {
-      "laufkraftGWh": 514.6,
-      "speicherGWh": 63.1,
-      "pumpenGWh": 65.8,
-      "pvGWh": 17.9,
-      "windGWh": 216.5,
-      "biomasseGWh": 50,
-      "gasGWh": 242.8,
-      "loadGWh": 1225.4,
-      "renewableGWh": 820.8,
-      "totalGenerationGWh": 1125.7,
-      "renewableSharePercent": 73,
-      "priceAvg": 161.78,
+      "laufkraftGWh": 452.7,
+      "speicherGWh": 63.6,
+      "pumpenGWh": 50,
+      "pvGWh": 15.7,
+      "windGWh": 143.4,
+      "biomasseGWh": 42.8,
+      "gasGWh": 210.5,
+      "loadGWh": 1068.4,
+      "renewableGWh": 676.9,
+      "totalGenerationGWh": 946.5,
+      "renewableSharePercent": 72,
+      "priceAvg": 156.97,
       "priceMin": 52.75,
-      "priceMax": 240.63,
+      "priceMax": 234.18,
       "negativePriceHours": 0,
-      "netExportGWh": -146.5
+      "netExportGWh": -155
     },
     "newsSources": [
+      {
+        "title": "Strom- und Gasverbrauch in Österreich im November gestiegen",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFladkQ2Z2g0eHlETzB3aHlRdGtfcjJyRFpQMGZ6NVlnb0xycVdvS0doblhSRXJEZktxS2YxTTM3Skxoelk5OFVRYklKUG5RZzI3WkdtdlliOVBQT0Vxc3FCLWxDVjdvNkNNUE05d1VyX2p4NkNxTFlqUkNQbThLT2VTZGdjbjA?oc=5",
+        "source": "VOL.AT",
+        "pubDate": "2026-12-28"
+      },
+      {
+        "title": "Strom 2027 in Österreich: Alle Änderungen für Kunden",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalVBOGFnVl9wb0M0R2RVeE9BUkNpc2FUNXRRMTY1aTAwUVJxMGdVOFlVYlFCZ0tmM0dDRllySDVFVXNwaEoyb295Mlh3UEw1WmRsb3Rqc1hDajQ3b3ZPcm0tR0Z5OVVKQjVEZFpyOE96QlpoRWpyelBJNmR1S2hiU2R6MDdxcjNnRWFV?oc=5",
+        "source": "wientoday.at",
+        "pubDate": "2026-12-28"
+      },
+      {
+        "title": "Hohe Kosten bremsen Holcims Zukunftspläne in Österreich",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNYOWhQSHZkZkxfY3pkU2VfWmVRR0U2cEROVE9PVjdQMUgzLUs0QVhseG5pTWZoeENMOC1uQW9rWWV4c3dDaXFPR3I3M05OcnRDZ1VFRXhBTU11NjlDc1paSnh4VlA2WHpieTVyWnZPNzZVVnRFV0h3VnU5NW5VNm1YZ0N0ZFRubjhDdkRjRGEyeWtVUkQ2T0JlZklRV25JTHZydA?oc=5",
+        "source": "DiePresse.com",
+        "pubDate": "2026-12-28"
+      },
       {
         "title": "Wirtschaft in der Region: Energiegemeinschaft aus Hermagor ist Vorzeigeprojekt in Wien",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS21Da3p6Ul9zQ0gwejZSWWluOVlKTU1NalRtTzhmbWRfSEpBWFoyamtPcXotOXM3U3pCNnVZaU9nX1hpN2ZaS0ZDcHNUMXJCaEk0eXhHMUNqMTlNZDRmTm1YWm1VUUNQaG9YUnBQNjhFdnk2VFZidWxJdG9RLTVGRVV6d1E1dGFRR0wweG93UjV0Sk1PS2p1Znh3VlJlNkdCODRCZkxUdkx2TjlnYVlQdEpScktBMEk?oc=5",
@@ -128,7 +147,7 @@
       {
         "title": "EU erzeugt im dritten Quartal 2026 50,7 % ihres Stroms erneuerbar",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXV5MlJYblNWcTM1bG1jTDlKVHFseGR5akpKdVVnOHAycUlBZ0Z2MXRnTjAtbUFNMUdLT2xmQ1pKRmJXX1hWcmlLbFd3N2c2cG1YNGc1WHlXWXZYX01MeXJPbmhjam9KdHRTbFhEdjM1RUg2NU5xSzBBbzRpOENFTUh1T3cwWlFidXBlRVlzbGdYbzQ?oc=5",
-        "source": "energynews.pro",
+        "source": "Energynews.pro",
         "pubDate": "2026-12-25"
       },
       {
@@ -138,28 +157,10 @@
         "pubDate": "2026-12-25"
       },
       {
-        "title": "Förderung, Strompreis, Abgaben: Was sich 2027 für Betriebe ändert",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHhGRG1RaU8zSnZPS01Bc2ItQXBpVzY2U0syMXNOV1JJd2dKUzJjRUNldUtaemdiYkdLcnZvM1QwV3hCREhiZlhGdTFRTEhXYW5JQzQwZmI5bkJydElFX3NuQmNpbUI3THNFb29vNHVlNXBaTG0zenpzU2tMa3p6aHNUYzhGQ2Y1Q2Z1aGNfcE5HeVhiYmluMnFweDlUbkM3YlYtYWdpM2FSd1hscG9SdA?oc=5",
-        "source": "Kleine Zeitung",
-        "pubDate": "2026-12-25"
-      },
-      {
-        "title": "Erneuerbare Energien lieferten im dritten Quartal 50.7 % des EU-Stroms.",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDhmWDRyN0x6dEVxT1BTMUpIc1dtV3lKeGM4b1N3ZGw2b1JGa081Q0RWdmZPRmZoam53cm1mSWlpQ2RmSlE3UTFuSk9zNURuaFpJemJmblJ3bW5qdnlDNWRXOFBtSjlWeWRKTTVvYmIzRnRtdVBvVWs4eVhva2FzQ3NWQlVTWnA4WmlOek80ZXp4clVUak5iNVpEcmtCTkFmNkc0T0JoWjA?oc=5",
-        "source": "The European Times",
-        "pubDate": "2026-12-24"
-      },
-      {
-        "title": "Gestaffelte Umstellung – Neue Strom-Regel trifft alle Haushalte in Österreich",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONXJ4UVFYZWJnaFFHQUlFenJrMGpldE1abmpEX0k3MHFDVHVLdEpKektlTjZIeDF0Q2g1UlhXZy1XR1VGNjZ1a3lmTWRpcDVkVFh2WnRnRmJuSWFTclYyc1h4V3RCSVN6SFF4ZGgwTHZyclhXbmtYT1pBZEFpcl9IZVQ5SWpqLW03OTI2c2N5bw?oc=5",
+        "title": "Ab Jänner 2027 – Strompreis sinkt – jetzt kommen weitere Entlastungen",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVENEbklhX3YtaVowSE5ZNXY5cHJBZV9QZVlaR0VicHB1NVQ4a2RGUkloUTR5akNLMUlyY0ZIcVNOMzdzWmtTQzd2UlJTZFBfckwxYUxyNmluc0o1Rkl5VWNVUVd0VnNTTlRKbEFRMjFybkFvZ3puUjhMdl9vbV8wSkxPenJWc2RQNmw4?oc=5",
         "source": "Heute",
-        "pubDate": "2026-12-24"
-      },
-      {
-        "title": "Wie hart trifft die Energiekrise Deutschland? Aktuelle Energiepreise im Überblick",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNGI2SzJPSUU5U2hzV3lrTk5NTkVEWHFsXzFEUkVZSEVRR3FGM2RzNGVXXzdhLXp2QkM0ZUMzZ252WmdQVFFNN1VYdXdHbDhsQ2ZneWFGcVh3TGFVMTNhalZYWGlhQW5iOThjQmdyWWZXcDVGRWsxSTB5OURicERYRTNNLUZCU2V6bXFxRFY1NmpXR1NnWXNrNkwwYXR5RFR6RkJOTGFR?oc=5",
-        "source": "FAZ",
-        "pubDate": "2026-12-24"
+        "pubDate": "2026-12-25"
       }
     ]
   },
