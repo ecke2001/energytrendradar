@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T22:30:13.146Z",
-  "lastUpdatedFormatted": "28.12.2026, 23:30",
+  "lastUpdated": "2026-12-29T07:10:56.203Z",
+  "lastUpdatedFormatted": "29.12.2026, 08:10",
   "dataAsOf": "2026-12-27T19:45:00.000Z",
   "version": "3.0.0",
   "sources": [
@@ -20,35 +20,44 @@
   ],
   "sourceStatus": {
     "generation": {
-      "ok": true,
-      "lastAttempt": "2026-12-28T22:30:13.146Z",
+      "ok": false,
+      "lastAttempt": "2026-12-29T07:10:56.203Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-27T19:45:00.000Z"
+      "dataUntil": "2026-12-27T19:45:00.000Z",
+      "error": "fetch failed"
     },
     "prices": {
-      "ok": true,
-      "lastAttempt": "2026-12-28T22:30:13.146Z",
+      "ok": false,
+      "lastAttempt": "2026-12-29T07:10:56.203Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-28T22:30:00.000Z"
+      "dataUntil": "2026-12-28T22:30:00.000Z",
+      "error": "fetch failed"
     },
     "crossBorder": {
-      "ok": true,
-      "lastAttempt": "2026-12-28T22:30:13.146Z",
+      "ok": false,
+      "lastAttempt": "2026-12-29T07:10:56.203Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-28T19:45:00.000Z"
+      "dataUntil": "2026-12-28T19:45:00.000Z",
+      "error": "fetch failed"
     },
     "weeklyStats": {
-      "ok": true,
-      "lastAttempt": "2026-12-28T22:30:13.146Z",
+      "ok": false,
+      "lastAttempt": "2026-12-29T07:10:56.203Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-26"
+      "dataUntil": "2026-12-26",
+      "error": "fetch failed"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2026-12-28T22:30:13.146Z",
-      "lastSuccess": "2026-12-28T22:30:13.146Z",
+      "lastAttempt": "2026-12-29T07:10:56.203Z",
+      "lastSuccess": "2026-12-29T07:10:56.203Z",
       "dataUntil": "2026-12-28"
     }
   },
-  "warnings": []
+  "warnings": [
+    "generation: fetch failed – letzte gültige Daten bleiben erhalten",
+    "prices: fetch failed – letzte gültige Daten bleiben erhalten",
+    "crossBorder: fetch failed – letzte gültige Daten bleiben erhalten",
+    "weeklyStats: fetch failed – letzte gültige Daten bleiben erhalten"
+  ]
 }
