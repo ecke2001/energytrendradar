@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T06:33:23.056Z",
-  "lastUpdatedFormatted": "30.12.2026, 07:33",
+  "lastUpdated": "2026-12-30T19:34:43.550Z",
+  "lastUpdatedFormatted": "30.12.2026, 20:34",
   "dataAsOf": "2026-12-27T19:45:00.000Z",
   "version": "3.0.0",
   "sources": [
@@ -21,43 +21,43 @@
   "sourceStatus": {
     "generation": {
       "ok": false,
-      "lastAttempt": "2026-12-30T06:33:23.056Z",
+      "lastAttempt": "2026-12-30T19:34:43.550Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-27T19:45:00.000Z",
-      "error": "fetch failed"
+      "error": "HTTP 503"
     },
     "prices": {
       "ok": false,
-      "lastAttempt": "2026-12-30T06:33:23.056Z",
+      "lastAttempt": "2026-12-30T19:34:43.550Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-28T22:30:00.000Z",
-      "error": "fetch failed"
+      "error": "HTTP 503"
     },
     "crossBorder": {
       "ok": false,
-      "lastAttempt": "2026-12-30T06:33:23.056Z",
+      "lastAttempt": "2026-12-30T19:34:43.550Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-28T19:45:00.000Z",
-      "error": "fetch failed"
+      "error": "HTTP 503"
     },
     "weeklyStats": {
       "ok": false,
-      "lastAttempt": "2026-12-30T06:33:23.056Z",
+      "lastAttempt": "2026-12-30T19:34:43.550Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-26",
-      "error": "fetch failed"
+      "error": "HTTP 503"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2026-12-30T06:33:23.056Z",
-      "lastSuccess": "2026-12-30T06:33:23.056Z",
-      "dataUntil": "2026-12-29"
+      "lastAttempt": "2026-12-30T19:34:43.550Z",
+      "lastSuccess": "2026-12-30T19:34:43.550Z",
+      "dataUntil": "2026-12-30"
     }
   },
   "warnings": [
-    "generation: fetch failed – letzte gültige Daten bleiben erhalten",
-    "prices: fetch failed – letzte gültige Daten bleiben erhalten",
-    "crossBorder: fetch failed – letzte gültige Daten bleiben erhalten",
-    "weeklyStats: fetch failed – letzte gültige Daten bleiben erhalten"
+    "generation: HTTP 503 – letzte gültige Daten bleiben erhalten",
+    "prices: HTTP 503 – letzte gültige Daten bleiben erhalten",
+    "crossBorder: HTTP 503 – letzte gültige Daten bleiben erhalten",
+    "weeklyStats: HTTP 503 – letzte gültige Daten bleiben erhalten"
   ]
 }
