@@ -3,109 +3,109 @@
     "id": "report-2026-kw53",
     "weekNumber": 53,
     "year": 2026,
-    "title": "Wochenbericht KW 53/2026: Wasserkraft 3 867 MW, Spotpreis 78,07 €/MWh",
-    "dateGenerated": "2026-12-29",
-    "executiveSummary": "Momentaufnahme vom 29.12.2026: Die Wasserkraft liefert 3 867 MW und deckt 58 % der Netzlast von 6 703 MW; der Erneuerbaren-Anteil an der Erzeugung liegt bei 96 %. Der Day-Ahead-Preis liegt bei 78,07 €/MWh (24-h-Schnitt 99,56 €/MWh). Für diesen Bericht lagen keine vollständigen Wochenwerte vor.",
+    "title": "Wochenbericht KW 53/2026: Wasserkraft 3 051 MW, Spotpreis 91,03 €/MWh",
+    "dateGenerated": "2026-12-31",
+    "executiveSummary": "Momentaufnahme vom 31.12.2026: Die Wasserkraft liefert 3 051 MW und deckt 50 % der Netzlast von 6 158 MW; der Erneuerbaren-Anteil an der Erzeugung liegt bei 93 %. Der Day-Ahead-Preis liegt bei 91,03 €/MWh (24-h-Schnitt 86,18 €/MWh). Für diesen Bericht lagen keine vollständigen Wochenwerte vor.",
     "austriaHighlights": [
-      "Laufwasserkraft aktuell 3 717 MW, Speicher- und Pumpspeicherturbinen 150 MW, Pumpbetrieb 0 MW.",
-      "Spotmarkt (24 h): 16,61 bis 197,94 €/MWh, Ø 99,56 €/MWh.",
-      "Grenzflüsse aktuell: Saldo +2 013 MW (Netto-Export); größter Einzelfluss: Ungarn +1 730 MW (Export)."
+      "Laufwasserkraft aktuell 3 025 MW, Speicher- und Pumpspeicherturbinen 26 MW, Pumpbetrieb 172 MW.",
+      "Spotmarkt (24 h): 70,66 bis 119,54 €/MWh, Ø 86,18 €/MWh.",
+      "Grenzflüsse aktuell: Saldo -558 MW (Netto-Import); größter Einzelfluss: Tschechien -1 575 MW (Import)."
     ],
     "internationalHighlights": [
-      "Wie hart trifft die Energiekrise Deutschland? Aktuelle Energiepreise im Überblick (FAZ, 24.12.2026)",
-      "Finanzleasingunternehmen steigt mit 800 Millionen Yuan in die Energiespeicherbranche ein: Warum investieren Finanzinstitute massiv in das Energiespeicher-Geschäft? (36Kr, 23.12.2026)",
-      "Wasserstoff: Kommission kommt der Industrie entgegen (Table.Briefings, 22.12.2026)"
+      "Atomkraft: China, Frankreich und die deutsche Geisterfahrt (DIE ACHSE DES GUTEN. ACHGUT.COM, 30.12.2026)",
+      "Energiemonitor: Schafft Deutschland die Energiewende? (DIE ZEIT, 29.12.2026)",
+      "EEG-Reform: Mehrkosten könnten Stromsteuersenkung ab 2028 gefährden (www.epochtimes.de, 29.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Laufwasserkraft aktuell 3 717 MW.",
-      "pumpspeicherStatus": "Turbinen aktuell 150 MW, Pumpen 0 MW; 24-h-Preisspanne 181,33 €/MWh.",
+      "laufkraftTrend": "Laufwasserkraft aktuell 3 025 MW.",
+      "pumpspeicherStatus": "Turbinen aktuell 26 MW, Pumpen 172 MW; 24-h-Preisspanne 48,88 €/MWh.",
       "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung.",
       "projektUpdates": [
+        "Stromverbrauch steigt, Wasserkraft lässt aus, Gasspeicher leeren sich (Kleine Zeitung, 28.12.2026)",
         "Wirtschaft in der Region: Energiegemeinschaft aus Hermagor ist Vorzeigeprojekt in Wien (MeinBezirk.at, 27.12.2026)",
-        "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)",
-        "Lebensräume erhalten, nicht verbauen: Kraftwerke oder Naturschutz? (MeinBezirk.at, 20.12.2026)"
+        "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)"
       ]
     },
     "strategicTips": [
       {
         "topic": "Preisspitzen bedienen",
-        "recommendation": "Bei einer Preisspanne von 181,33 €/MWh (Minimum 16,61, Maximum 197,94 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
+        "recommendation": "Bei einer Preisspanne von 48,88 €/MWh (Minimum 70,66, Maximum 119,54 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
         "targetGroup": "Erzeuger"
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 181,33 €/MWh im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 48,88 €/MWh im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Größter aktueller Fluss: Ungarn (+1 730 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Größter aktueller Fluss: Tschechien (-1 575 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-12-29",
-    "periodEnd": "2026-12-29",
-    "dataAsOf": "2026-12-27T19:45:00.000Z",
-    "generatedAt": "2026-12-29T07:15:13.939Z",
+    "periodStart": "2026-12-31",
+    "periodEnd": "2026-12-31",
+    "dataAsOf": "2026-12-31T04:30:00.000Z",
+    "generatedAt": "2026-12-31T06:33:07.850Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "3 867 MW (58 % der Last)"
+        "value": "3 051 MW (50 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "78,07 €/MWh"
+        "value": "91,03 €/MWh"
       }
     ],
     "newsSources": [
       {
-        "title": "Strom- und Gasverbrauch in Österreich im November gestiegen",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFladkQ2Z2g0eHlETzB3aHlRdGtfcjJyRFpQMGZ6NVlnb0xycVdvS0doblhSRXJEZktxS2YxTTM3Skxoelk5OFVRYklKUG5RZzI3WkdtdlliOVBQT0Vxc3FCLWxDVjdvNkNNUE05d1VyX2p4NkNxTFlqUkNQbThLT2VTZGdjbjA?oc=5",
-        "source": "VOL.AT",
-        "pubDate": "2026-12-28"
+        "title": "Wenn Windstrom so billig ist, warum muss er dann 20 Jahre lang gefördert werden?",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMmZ3SFU4Zi1ZWVlIRmhacVZpYzF1OGFZUmZXb1VGTUk4UmtNODM0TzljZzRULUxtREViTUNmU0MzVFlTeVVncWpVMTR0STBRR0Vkd3Zha3RhLU9pUjRqMEtuaU5oV0RxcUxkVy03T0tLdGNxMUxCNkc1TXUwaHdmT0E1SS1mczg5R1hjRWIwWWtnRkc5aHhMQ3JuWEhPUnhzNGlQalRrNTlHLTV5c0ZmV3RCZ1BDYUVkSktObjZfR180MThjZ0hObw?oc=5",
+        "source": "FPÖ",
+        "pubDate": "2026-12-30"
       },
       {
-        "title": "Strom 2027 in Österreich: Alle Änderungen für Kunden",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalVBOGFnVl9wb0M0R2RVeE9BUkNpc2FUNXRRMTY1aTAwUVJxMGdVOFlVYlFCZ0tmM0dDRllySDVFVXNwaEoyb295Mlh3UEw1WmRsb3Rqc1hDajQ3b3ZPcm0tR0Z5OVVKQjVEZFpyOE96QlpoRWpyelBJNmR1S2hiU2R6MDdxcjNnRWFV?oc=5",
-        "source": "wientoday.at",
-        "pubDate": "2026-12-28"
+        "title": "Leistungspreis für Haushalte: So rechnet Österreich",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82LUhWNWJXbmdSX1JCQVlFZ1RndXpqckRwcERaXzRVYnZ1VzdkZ0hmQkJfR0tsNHVWcC1nMFdBalZiMUMxX1JzUDNrY3YtbE9lc2VSVlVCbFY2VF9FNTRHelNjcnh0d0tSZDZleUNvSkRyNmdZ?oc=5",
+        "source": "Cleanthinking",
+        "pubDate": "2026-12-30"
       },
       {
-        "title": "Hohe Kosten bremsen Holcims Zukunftspläne in Österreich",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNYOWhQSHZkZkxfY3pkU2VfWmVRR0U2cEROVE9PVjdQMUgzLUs0QVhseG5pTWZoeENMOC1uQW9rWWV4c3dDaXFPR3I3M05OcnRDZ1VFRXhBTU11NjlDc1paSnh4VlA2WHpieTVyWnZPNzZVVnRFV0h3VnU5NW5VNm1YZ0N0ZFRubjhDdkRjRGEyeWtVUkQ2T0JlZklRV25JTHZydA?oc=5",
-        "source": "DiePresse.com",
-        "pubDate": "2026-12-28"
+        "title": "Österreich: E-Control führt Leistungspreis für Strom-Haushalte ein",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFRhZ09wYkI2M0dNSWZYUmlvcjRBMEFNTjcyMWR5NmlkTEFheXltTlRGcFZXaVFIaU1fc2xPRU8xb0x5TmV3c1dnZkFOLVNkLWliRWpJNU5rVF9DQUpnNWUyNGIydVh4VHJoV0VVWVBBczcyc2tnZk9fNU96Qy10Ym5YbWFmeVVPaDNMZk9RbW04dzdpbDJMNjEzZWhFM253Ujk5akVYUkRfV0lISE00Ng?oc=5",
+        "source": "Dosya Haber",
+        "pubDate": "2026-12-30"
       },
       {
-        "title": "Wirtschaft in der Region: Energiegemeinschaft aus Hermagor ist Vorzeigeprojekt in Wien",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS21Da3p6Ul9zQ0gwejZSWWluOVlKTU1NalRtTzhmbWRfSEpBWFoyamtPcXotOXM3U3pCNnVZaU9nX1hpN2ZaS0ZDcHNUMXJCaEk0eXhHMUNqMTlNZDRmTm1YWm1VUUNQaG9YUnBQNjhFdnk2VFZidWxJdG9RLTVGRVV6d1E1dGFRR0wweG93UjV0Sk1PS2p1Znh3VlJlNkdCODRCZkxUdkx2TjlnYVlQdEpScktBMEk?oc=5",
-        "source": "MeinBezirk.at",
-        "pubDate": "2026-12-27"
+        "title": "Gaspreise 2027 in Österreich: Ökonomin erwartet hohe Preise",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGhZeXlFNTlSTUpsREZjRlYybVViYjlVRXpWd0dPeHFZOVJmZy1WSW9hVm1LZ0dfQjJZbzJ0dXJlOEJfRy1PMy05X0RVNG1IamhEV0JHN3lrbERjOGhObXRxZGVfNTdVUTlkZ3VpOUhQZGhzeWQ0OTZVMjZIZk9Yb0s1MzAwMFk5dFE?oc=5",
+        "source": "KOSMO | Eine starke Verbindung!",
+        "pubDate": "2026-12-30"
       },
       {
-        "title": "Was sich 2027 für Stromkunden in Österreich ändern wird",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFlSSGtLR3ZPT19xSWF2ZVhydGZHSlhZZVIzeE5nV0p2OXhCeWFCcXRLV0VKd01jcnFTZ3lDcmFzNzJ3WVhXemhGcmdISVVSUkN4THdGcTFXcEhEanh6X3JEZ2hRd2lzV0RqNXB4ckNyV0cyNnpPRl9ZZi1JMlJwREREMDFhY0ViOS0zaVUydE0xeWk3Z0wyRnR3U0lPaEUzREJwRngxc2RsQjh2V1pN?oc=5",
-        "source": "Kurier",
-        "pubDate": "2026-12-27"
+        "title": "Wirtschaftsforscherin erwartet 2027 hohe Gaspreise",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemY3SkNLMHFzTTFzRUs4c1hXbEF0Rlg4Rzc0MFdDYWhSMUdUeUo5eUhHXzJRdTE4Uy1xSDF2Nzczems4bHZHckpwbzl3WnpudkNsMFBva3FwZTN2VVl2SHNBa3lRZi00aHdwT1ZvZXBYeVA3ZjZlRS0xeTlhbTZ4ZXdsZnFpTXhiYlo3X3RSdE1oNldjZndTOEtnVXplWVk?oc=5",
+        "source": "GMX.AT",
+        "pubDate": "2026-12-30"
       },
       {
-        "title": "EU erzeugt im dritten Quartal 2026 50,7 % ihres Stroms erneuerbar",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXV5MlJYblNWcTM1bG1jTDlKVHFseGR5akpKdVVnOHAycUlBZ0Z2MXRnTjAtbUFNMUdLT2xmQ1pKRmJXX1hWcmlLbFd3N2c2cG1YNGc1WHlXWXZYX01MeXJPbmhjam9KdHRTbFhEdjM1RUg2NU5xSzBBbzRpOENFTUh1T3cwWlFidXBlRVlzbGdYbzQ?oc=5",
-        "source": "Energynews.pro",
-        "pubDate": "2026-12-25"
-      },
-      {
-        "title": "Ab 2027: Neue Strom-Regel macht gleichzeitigen Verbrauch teurer",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQemJyWENiLU8zNkVIVUxXZUVvRzBpYmJ3Z1oydndmV3g1OE44azB2M09KUFBYOU9mODNXeUhadC1mbEl2WUoxX1RfR3RmejRnX0dXalp0bmVxZ2FZenpONE1jR2s2WUNROS03OEh6M0F3MU5XYkRCOFF1dUR3UjltYXF1N1d5Xzl0eG9HYUdQUkRLYTg1N0E3VExR0gGfAUFVX3lxTE81cFRVcS1BM1B5bDVoSEVrT3RITThsQ3hnUEZOTWxWMk1vWFN1bVJ3SUtaUkNIcWFjcEFhbTZKd1NONWlkR2wtMlJqdEw0dVlWLUlObWNMYnNzV0o5VjJMdGpCMklxeU1ENlNVS3lJVnM3NV92V0xHd25JNlY1YlNvSF9NVTB4NlFod1ZjLXE4QjM0WEVvN0pxVi1iUmxycw?oc=5",
-        "source": "oe24",
-        "pubDate": "2026-12-25"
-      },
-      {
-        "title": "Ab Jänner 2027 – Strompreis sinkt – jetzt kommen weitere Entlastungen",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVENEbklhX3YtaVowSE5ZNXY5cHJBZV9QZVlaR0VicHB1NVQ4a2RGUkloUTR5akNLMUlyY0ZIcVNOMzdzWmtTQzd2UlJTZFBfckwxYUxyNmluc0o1Rkl5VWNVUVd0VnNTTlRKbEFRMjFybkFvZ3puUjhMdl9vbV8wSkxPenJWc2RQNmw4?oc=5",
+        "title": "\"Mehrere Hundert Euro\" – Harte Strom-Regeln – für wen es jetzt teurer wird",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYU1TeGFyenNSVHdLeGltYzFUNDhtUWs2Z2pmYzZ3SzVueTBWMkN1eE1XWXFhMlR5TEVwVE1wQlYyQUZQQ1FOZ3dFeUJIYmp1UlhEUjYzSm1vWU5KTjdpdmJDWXdVcUxtN2lSbEUwX2FmOWF5SmtsYzNsUmt4LXJIVzNRZkcwc2dm?oc=5",
         "source": "Heute",
-        "pubDate": "2026-12-25"
+        "pubDate": "2026-12-30"
+      },
+      {
+        "title": "Atomkraft: China, Frankreich und die deutsche Geisterfahrt",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObkRfWHVTNXlxZ3BWYm5USnRScG40MHNhMzJEeWxGZE9McG9UMW5GZ1B3UG10Ui0wZTBNMmoxbFdFZDBDbmdVUGRESG1vWkFFQVIzNXFpU2lNSVhZWUlSSVNYcGhwa1JVcjRHdGhRaU55V2txLWRqb1R3UklrRVpMcHNrTFd0Z1dJYnFOeDlHeGNjUjZnYTZhc3Fob1BqcGpp?oc=5",
+        "source": "DIE ACHSE DES GUTEN. ACHGUT.COM",
+        "pubDate": "2026-12-30"
+      },
+      {
+        "title": "Stromkosten 2027: Warum gestrichene Gebühren kaum Entlastung bringen könnten",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRjd2OGhNclZFOW4yZHNJU1dYNU93UWh5WDBTWUpzRW55WU0zMVNhY2kycG9iTkFKaHBxODQ2NDY1MVJJLWtjbDJVdTV1anhIb1Y2bzRJMXpSQXpLRVp5RlRKY2drZFVZaFVaSldaREJwY0dMNmwyaG5lRnU5amJvcFl1VkFydmxMWVJlajBXTlBKUUdUYk82dUJIRHpJUFFi?oc=5",
+        "source": "KOSMO | Eine starke Verbindung!",
+        "pubDate": "2026-12-29"
       }
     ]
   },

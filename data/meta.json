@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-30T19:34:43.550Z",
-  "lastUpdatedFormatted": "30.12.2026, 20:34",
-  "dataAsOf": "2026-12-27T19:45:00.000Z",
+  "lastUpdated": "2026-12-31T06:25:56.238Z",
+  "lastUpdatedFormatted": "31.12.2026, 07:25",
+  "dataAsOf": "2026-12-31T04:30:00.000Z",
   "version": "3.0.0",
   "sources": [
     {
@@ -20,44 +20,38 @@
   ],
   "sourceStatus": {
     "generation": {
-      "ok": false,
-      "lastAttempt": "2026-12-30T19:34:43.550Z",
-      "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-27T19:45:00.000Z",
-      "error": "HTTP 503"
+      "ok": true,
+      "lastAttempt": "2026-12-31T06:25:56.238Z",
+      "lastSuccess": "2026-12-31T06:25:56.238Z",
+      "dataUntil": "2026-12-31T04:30:00.000Z"
     },
     "prices": {
-      "ok": false,
-      "lastAttempt": "2026-12-30T19:34:43.550Z",
-      "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-28T22:30:00.000Z",
-      "error": "HTTP 503"
+      "ok": true,
+      "lastAttempt": "2026-12-31T06:25:56.238Z",
+      "lastSuccess": "2026-12-31T06:25:56.238Z",
+      "dataUntil": "2026-12-31T06:15:00.000Z"
     },
     "crossBorder": {
-      "ok": false,
-      "lastAttempt": "2026-12-30T19:34:43.550Z",
-      "lastSuccess": "2026-12-28T22:30:13.146Z",
-      "dataUntil": "2026-12-28T19:45:00.000Z",
-      "error": "HTTP 503"
+      "ok": true,
+      "lastAttempt": "2026-12-31T06:25:56.238Z",
+      "lastSuccess": "2026-12-31T06:25:56.238Z",
+      "dataUntil": "2026-12-31T03:15:00.000Z"
     },
     "weeklyStats": {
       "ok": false,
-      "lastAttempt": "2026-12-30T19:34:43.550Z",
+      "lastAttempt": "2026-12-31T06:25:56.238Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-26",
-      "error": "HTTP 503"
+      "error": "public_power ohne Zeitraum – keine Wochenstatistik möglich"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2026-12-30T19:34:43.550Z",
-      "lastSuccess": "2026-12-30T19:34:43.550Z",
+      "lastAttempt": "2026-12-31T06:25:56.238Z",
+      "lastSuccess": "2026-12-31T06:25:56.238Z",
       "dataUntil": "2026-12-30"
     }
   },
   "warnings": [
-    "generation: HTTP 503 – letzte gültige Daten bleiben erhalten",
-    "prices: HTTP 503 – letzte gültige Daten bleiben erhalten",
-    "crossBorder: HTTP 503 – letzte gültige Daten bleiben erhalten",
-    "weeklyStats: HTTP 503 – letzte gültige Daten bleiben erhalten"
+    "weeklyStats: public_power ohne Zeitraum – keine Wochenstatistik möglich – letzte gültige Daten bleiben erhalten"
   ]
 }
