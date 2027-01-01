@@ -3,27 +3,27 @@
     "id": "report-2026-kw53",
     "weekNumber": 53,
     "year": 2026,
-    "title": "Wochenbericht KW 53/2026: Wasserkraft 3 051 MW, Spotpreis 91,03 €/MWh",
-    "dateGenerated": "2026-12-31",
-    "executiveSummary": "Momentaufnahme vom 31.12.2026: Die Wasserkraft liefert 3 051 MW und deckt 50 % der Netzlast von 6 158 MW; der Erneuerbaren-Anteil an der Erzeugung liegt bei 93 %. Der Day-Ahead-Preis liegt bei 91,03 €/MWh (24-h-Schnitt 86,18 €/MWh). Für diesen Bericht lagen keine vollständigen Wochenwerte vor.",
+    "title": "Wochenbericht KW 53/2026: Wasserkraft 3 104 MW, Spotpreis 91,03 €/MWh",
+    "dateGenerated": "2027-01-01",
+    "executiveSummary": "Momentaufnahme vom 01.01.2027: Die Wasserkraft liefert 3 104 MW und deckt 57 % der Netzlast von 5 444 MW; der Erneuerbaren-Anteil an der Erzeugung liegt bei 90 %. Der Day-Ahead-Preis liegt bei 91,03 €/MWh (24-h-Schnitt 86,18 €/MWh). Für diesen Bericht lagen keine vollständigen Wochenwerte vor.",
     "austriaHighlights": [
-      "Laufwasserkraft aktuell 3 025 MW, Speicher- und Pumpspeicherturbinen 26 MW, Pumpbetrieb 172 MW.",
+      "Laufwasserkraft aktuell 3 067 MW, Speicher- und Pumpspeicherturbinen 37 MW, Pumpbetrieb 902 MW.",
       "Spotmarkt (24 h): 70,66 bis 119,54 €/MWh, Ø 86,18 €/MWh.",
-      "Grenzflüsse aktuell: Saldo -558 MW (Netto-Import); größter Einzelfluss: Tschechien -1 575 MW (Import)."
+      "Grenzflüsse aktuell: Saldo -1 257 MW (Netto-Import); größter Einzelfluss: Tschechien -1 462 MW (Import)."
     ],
     "internationalHighlights": [
+      "Energiemonitor: Schafft Deutschland die Energiewende? (DIE ZEIT, 01.01.2027)",
       "Atomkraft: China, Frankreich und die deutsche Geisterfahrt (DIE ACHSE DES GUTEN. ACHGUT.COM, 30.12.2026)",
-      "Energiemonitor: Schafft Deutschland die Energiewende? (DIE ZEIT, 29.12.2026)",
       "EEG-Reform: Mehrkosten könnten Stromsteuersenkung ab 2028 gefährden (www.epochtimes.de, 29.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Laufwasserkraft aktuell 3 025 MW.",
-      "pumpspeicherStatus": "Turbinen aktuell 26 MW, Pumpen 172 MW; 24-h-Preisspanne 48,88 €/MWh.",
+      "laufkraftTrend": "Laufwasserkraft aktuell 3 067 MW.",
+      "pumpspeicherStatus": "Turbinen aktuell 37 MW, Pumpen 902 MW; 24-h-Preisspanne 48,88 €/MWh.",
       "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung.",
       "projektUpdates": [
         "Stromverbrauch steigt, Wasserkraft lässt aus, Gasspeicher leeren sich (Kleine Zeitung, 28.12.2026)",
         "Wirtschaft in der Region: Energiegemeinschaft aus Hermagor ist Vorzeigeprojekt in Wien (MeinBezirk.at, 27.12.2026)",
-        "Verbund Aktie: Anleger tauschen Wasserkraft gegen Stahl (AktienCheck.de, 21.12.2026)"
+        "Erdgas bestimmt trotz des Ausbaus erneuerbarer Energien 85 % der britischen Strompreise (Energynews.pro, 28.12.2026)"
       ]
     },
     "strategicTips": [
@@ -39,19 +39,19 @@
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Größter aktueller Fluss: Tschechien (-1 575 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Größter aktueller Fluss: Tschechien (-1 462 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2026-12-31",
-    "periodEnd": "2026-12-31",
-    "dataAsOf": "2026-12-31T04:30:00.000Z",
-    "generatedAt": "2026-12-31T06:33:07.850Z",
+    "periodStart": "2027-01-01",
+    "periodEnd": "2027-01-01",
+    "dataAsOf": "2027-01-01T03:00:00.000Z",
+    "generatedAt": "2027-01-01T07:07:12.270Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "3 051 MW (50 % der Last)"
+        "value": "3 104 MW (57 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
@@ -59,6 +59,18 @@
       }
     ],
     "newsSources": [
+      {
+        "title": "Energiemonitor: Schafft Deutschland die Energiewende?",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmZYS1EwRFd5cGs5V0Y5ZHV5bGJCbjZkeDZDMTFCWVcwYXlSM1R1Ym9QUDgtSmo2OXhUQXpoS3NYSTNHU04zc2RfTi1Yb0VaQkdIS1E0UkxhRHB4X2ZfZWpyMkdhWm5XMmlLUjN3NXZTV2NTX1lOamFzbnVPTlRfMC10WGRUMnBJaHBnR0pVd0ZUY1F1djBoYg?oc=5",
+        "source": "DIE ZEIT",
+        "pubDate": "2027-01-01"
+      },
+      {
+        "title": "EU: Klimapolitik beschleunigen",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RQU51ZWxvdmRmaW01ZmphTUNJc1E4X25hZ1hVdG82alc1Zk1HeDlXWmJrVHEtYXo4aThGVW54MEw3Ri1yc3I2bzFWSHU5UU9rMExVMER5Z0E2V283R2lxWVNveW1XUQ?oc=5",
+        "source": "energynews.pro",
+        "pubDate": "2026-12-31"
+      },
       {
         "title": "Wenn Windstrom so billig ist, warum muss er dann 20 Jahre lang gefördert werden?",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMmZ3SFU4Zi1ZWVlIRmhacVZpYzF1OGFZUmZXb1VGTUk4UmtNODM0TzljZzRULUxtREViTUNmU0MzVFlTeVVncWpVMTR0STBRR0Vkd3Zha3RhLU9pUjRqMEtuaU5oV0RxcUxkVy03T0tLdGNxMUxCNkc1TXUwaHdmT0E1SS1mczg5R1hjRWIwWWtnRkc5aHhMQ3JuWEhPUnhzNGlQalRrNTlHLTV5c0ZmV3RCZ1BDYUVkSktObjZfR180MThjZ0hObw?oc=5",
@@ -94,18 +106,6 @@
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYU1TeGFyenNSVHdLeGltYzFUNDhtUWs2Z2pmYzZ3SzVueTBWMkN1eE1XWXFhMlR5TEVwVE1wQlYyQUZQQ1FOZ3dFeUJIYmp1UlhEUjYzSm1vWU5KTjdpdmJDWXdVcUxtN2lSbEUwX2FmOWF5SmtsYzNsUmt4LXJIVzNRZkcwc2dm?oc=5",
         "source": "Heute",
         "pubDate": "2026-12-30"
-      },
-      {
-        "title": "Atomkraft: China, Frankreich und die deutsche Geisterfahrt",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObkRfWHVTNXlxZ3BWYm5USnRScG40MHNhMzJEeWxGZE9McG9UMW5GZ1B3UG10Ui0wZTBNMmoxbFdFZDBDbmdVUGRESG1vWkFFQVIzNXFpU2lNSVhZWUlSSVNYcGhwa1JVcjRHdGhRaU55V2txLWRqb1R3UklrRVpMcHNrTFd0Z1dJYnFOeDlHeGNjUjZnYTZhc3Fob1BqcGpp?oc=5",
-        "source": "DIE ACHSE DES GUTEN. ACHGUT.COM",
-        "pubDate": "2026-12-30"
-      },
-      {
-        "title": "Stromkosten 2027: Warum gestrichene Gebühren kaum Entlastung bringen könnten",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRjd2OGhNclZFOW4yZHNJU1dYNU93UWh5WDBTWUpzRW55WU0zMVNhY2kycG9iTkFKaHBxODQ2NDY1MVJJLWtjbDJVdTV1anhIb1Y2bzRJMXpSQXpLRVp5RlRKY2drZFVZaFVaSldaREJwY0dMNmwyaG5lRnU5amJvcFl1VkFydmxMWVJlajBXTlBKUUdUYk82dUJIRHpJUFFi?oc=5",
-        "source": "KOSMO | Eine starke Verbindung!",
-        "pubDate": "2026-12-29"
       }
     ]
   },
