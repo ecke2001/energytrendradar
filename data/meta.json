@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2027-01-01T06:57:43.498Z",
-  "lastUpdatedFormatted": "01.01.2027, 07:57",
-  "dataAsOf": "2027-01-01T03:00:00.000Z",
+  "lastUpdated": "2027-01-01T19:53:53.402Z",
+  "lastUpdatedFormatted": "01.01.2027, 20:53",
+  "dataAsOf": "2027-01-01T16:30:00.000Z",
   "version": "3.0.0",
   "sources": [
     {
@@ -21,39 +21,37 @@
   "sourceStatus": {
     "generation": {
       "ok": true,
-      "lastAttempt": "2027-01-01T06:57:43.498Z",
-      "lastSuccess": "2027-01-01T06:57:43.498Z",
-      "dataUntil": "2027-01-01T03:00:00.000Z"
+      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "lastSuccess": "2027-01-01T19:53:53.402Z",
+      "dataUntil": "2027-01-01T16:30:00.000Z"
     },
     "prices": {
-      "ok": false,
-      "lastAttempt": "2027-01-01T06:57:43.498Z",
-      "lastSuccess": "2026-12-31T06:25:56.238Z",
-      "dataUntil": "2026-12-31T06:15:00.000Z",
-      "error": "timeout"
+      "ok": true,
+      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "lastSuccess": "2027-01-01T19:53:53.402Z",
+      "dataUntil": "2027-01-01T19:45:00.000Z"
     },
     "crossBorder": {
       "ok": true,
-      "lastAttempt": "2027-01-01T06:57:43.498Z",
-      "lastSuccess": "2027-01-01T06:57:43.498Z",
-      "dataUntil": "2027-01-01T04:45:00.000Z"
+      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "lastSuccess": "2027-01-01T19:53:53.402Z",
+      "dataUntil": "2027-01-01T16:45:00.000Z"
     },
     "weeklyStats": {
       "ok": false,
-      "lastAttempt": "2027-01-01T06:57:43.498Z",
+      "lastAttempt": "2027-01-01T19:53:53.402Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-26",
       "error": "public_power ohne Zeitraum – keine Wochenstatistik möglich"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2027-01-01T06:57:43.498Z",
-      "lastSuccess": "2027-01-01T06:57:43.498Z",
+      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "lastSuccess": "2027-01-01T19:53:53.402Z",
       "dataUntil": "2027-01-01"
     }
   },
   "warnings": [
-    "prices: timeout – letzte gültige Daten bleiben erhalten",
     "weeklyStats: public_power ohne Zeitraum – keine Wochenstatistik möglich – letzte gültige Daten bleiben erhalten"
   ]
 }
