@@ -3,66 +3,66 @@
     "id": "report-2026-kw53",
     "weekNumber": 53,
     "year": 2026,
-    "title": "Wochenbericht KW 53/2026: Wasserkraft 3 104 MW, Spotpreis 91,03 €/MWh",
-    "dateGenerated": "2027-01-01",
-    "executiveSummary": "Momentaufnahme vom 01.01.2027: Die Wasserkraft liefert 3 104 MW und deckt 57 % der Netzlast von 5 444 MW; der Erneuerbaren-Anteil an der Erzeugung liegt bei 90 %. Der Day-Ahead-Preis liegt bei 91,03 €/MWh (24-h-Schnitt 86,18 €/MWh). Für diesen Bericht lagen keine vollständigen Wochenwerte vor.",
+    "title": "Wochenbericht KW 53/2026: Wasserkraft 4 000 MW, Spotpreis 89,91 €/MWh",
+    "dateGenerated": "2027-01-02",
+    "executiveSummary": "Momentaufnahme vom 02.01.2027: Die Wasserkraft liefert 4 000 MW und deckt 55 % der Netzlast von 7 316 MW; der Erneuerbaren-Anteil an der Erzeugung liegt bei 95 %. Der Day-Ahead-Preis liegt bei 89,91 €/MWh (24-h-Schnitt 57,38 €/MWh). Für diesen Bericht lagen keine vollständigen Wochenwerte vor.",
     "austriaHighlights": [
-      "Laufwasserkraft aktuell 3 067 MW, Speicher- und Pumpspeicherturbinen 37 MW, Pumpbetrieb 902 MW.",
-      "Spotmarkt (24 h): 70,66 bis 119,54 €/MWh, Ø 86,18 €/MWh.",
-      "Grenzflüsse aktuell: Saldo -1 257 MW (Netto-Import); größter Einzelfluss: Tschechien -1 462 MW (Import)."
+      "Laufwasserkraft aktuell 3 339 MW, Speicher- und Pumpspeicherturbinen 661 MW, Pumpbetrieb 0 MW.",
+      "Spotmarkt (24 h): 13,19 bis 147,41 €/MWh, Ø 57,38 €/MWh.",
+      "Grenzflüsse aktuell: Saldo +302 MW (Netto-Export); größter Einzelfluss: Ungarn +842 MW (Export)."
     ],
     "internationalHighlights": [
-      "Energiemonitor: Schafft Deutschland die Energiewende? (DIE ZEIT, 01.01.2027)",
+      "Rekordanteil erneuerbarer Energien in der EU, aber Deutschland verfehlt Ausbauziele (FAZ, 01.01.2027)",
       "Atomkraft: China, Frankreich und die deutsche Geisterfahrt (DIE ACHSE DES GUTEN. ACHGUT.COM, 30.12.2026)",
       "EEG-Reform: Mehrkosten könnten Stromsteuersenkung ab 2028 gefährden (www.epochtimes.de, 29.12.2026)"
     ],
     "hydroDeepDive": {
-      "laufkraftTrend": "Laufwasserkraft aktuell 3 067 MW.",
-      "pumpspeicherStatus": "Turbinen aktuell 37 MW, Pumpen 902 MW; 24-h-Preisspanne 48,88 €/MWh.",
+      "laufkraftTrend": "Laufwasserkraft aktuell 3 339 MW.",
+      "pumpspeicherStatus": "Turbinen aktuell 661 MW, Pumpen 0 MW; 24-h-Preisspanne 134,22 €/MWh.",
       "pegelstandAnalyse": "Direkte Pegel- und Speicherfüllstandsdaten sind nicht angebunden. Indikator ist die Laufwasserkraft-Erzeugung.",
       "projektUpdates": [
         "Stromverbrauch steigt, Wasserkraft lässt aus, Gasspeicher leeren sich (Kleine Zeitung, 28.12.2026)",
         "Wirtschaft in der Region: Energiegemeinschaft aus Hermagor ist Vorzeigeprojekt in Wien (MeinBezirk.at, 27.12.2026)",
-        "Erdgas bestimmt trotz des Ausbaus erneuerbarer Energien 85 % der britischen Strompreise (Energynews.pro, 28.12.2026)"
+        "Rekordanteil erneuerbarer Energien in der EU, aber Deutschland verfehlt Ausbauziele (FAZ, 01.01.2027)"
       ]
     },
     "strategicTips": [
       {
         "topic": "Preisspitzen bedienen",
-        "recommendation": "Bei einer Preisspanne von 48,88 €/MWh (Minimum 70,66, Maximum 119,54 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
+        "recommendation": "Bei einer Preisspanne von 134,22 €/MWh (Minimum 13,19, Maximum 147,41 €/MWh) lohnt sich die Verlagerung von Speicherabarbeitung in die Hochpreisstunden.",
         "targetGroup": "Erzeuger"
       },
       {
         "topic": "Wert von Flexibilität",
-        "recommendation": "Preisspanne 48,88 €/MWh im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
+        "recommendation": "Preisspanne 134,22 €/MWh im Berichtszeitraum: Business Cases für Pumpspeicher, Batteriespeicher und Repowering mit aktuellen Spreads statt historischer Durchschnittswerte rechnen.",
         "targetGroup": "Investoren"
       },
       {
         "topic": "Grenzkuppelstellen beobachten",
-        "recommendation": "Größter aktueller Fluss: Tschechien (-1 462 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
+        "recommendation": "Größter aktueller Fluss: Ungarn (+842 MW). Engpass- und Redispatch-Bedarf an dieser Grenze im Blick behalten.",
         "targetGroup": "Netzbetreiber"
       }
     ],
-    "periodStart": "2027-01-01",
-    "periodEnd": "2027-01-01",
-    "dataAsOf": "2027-01-01T03:00:00.000Z",
-    "generatedAt": "2027-01-01T07:07:12.270Z",
+    "periodStart": "2027-01-02",
+    "periodEnd": "2027-01-02",
+    "dataAsOf": "2027-01-01T16:30:00.000Z",
+    "generatedAt": "2027-01-02T06:35:38.393Z",
     "generatedBy": "data",
     "keyFigures": [
       {
         "label": "Momentaufnahme Wasserkraft",
-        "value": "3 104 MW (57 % der Last)"
+        "value": "4 000 MW (55 % der Last)"
       },
       {
         "label": "Momentaufnahme Spotpreis",
-        "value": "91,03 €/MWh"
+        "value": "89,91 €/MWh"
       }
     ],
     "newsSources": [
       {
-        "title": "Energiemonitor: Schafft Deutschland die Energiewende?",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmZYS1EwRFd5cGs5V0Y5ZHV5bGJCbjZkeDZDMTFCWVcwYXlSM1R1Ym9QUDgtSmo2OXhUQXpoS3NYSTNHU04zc2RfTi1Yb0VaQkdIS1E0UkxhRHB4X2ZfZWpyMkdhWm5XMmlLUjN3NXZTV2NTX1lOamFzbnVPTlRfMC10WGRUMnBJaHBnR0pVd0ZUY1F1djBoYg?oc=5",
-        "source": "DIE ZEIT",
+        "title": "Rekordanteil erneuerbarer Energien in der EU, aber Deutschland verfehlt Ausbauziele",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNnd6ME9vdFE2TTBzQ1pUT0JRekNkLUVWeXVraFh1WUM1cVVIdWt4ZS1EWDFlVUNKLTNBcWpkZ3dWQ2pQRDF6dEJQRXc5aVV1UUdfYWNuVjFPYmNOT1ZuZHJFUVhaeUhSUkNsRUlLS0NaRmQ4bXhMcVVCdlRCbHBPMkxGVDNHR25IRTRMajQySVY2T2MwcE02YjZCbE5VSWE0NGpDazh5SWhjTFRiWGxXaG9oS3NKWHZzQUFQdExQWkJGWkowNXlQLXRSVXVYVnZnZ1BNaHBHM3pSN2YxdGtxbnNTcDB0bTFfQkt3bzQtYVl3ekRm?oc=5",
+        "source": "FAZ",
         "pubDate": "2027-01-01"
       },
       {
@@ -78,6 +78,12 @@
         "pubDate": "2026-12-30"
       },
       {
+        "title": "\"Mehrere Hundert Euro\" – Harte Strom-Regeln – für wen es jetzt teurer wird",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYU1TeGFyenNSVHdLeGltYzFUNDhtUWs2Z2pmYzZ3SzVueTBWMkN1eE1XWXFhMlR5TEVwVE1wQlYyQUZQQ1FOZ3dFeUJIYmp1UlhEUjYzSm1vWU5KTjdpdmJDWXdVcUxtN2lSbEUwX2FmOWF5SmtsYzNsUmt4LXJIVzNRZkcwc2dm?oc=5",
+        "source": "Heute",
+        "pubDate": "2026-12-30"
+      },
+      {
         "title": "Leistungspreis für Haushalte: So rechnet Österreich",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82LUhWNWJXbmdSX1JCQVlFZ1RndXpqckRwcERaXzRVYnZ1VzdkZ0hmQkJfR0tsNHVWcC1nMFdBalZiMUMxX1JzUDNrY3YtbE9lc2VSVlVCbFY2VF9FNTRHelNjcnh0d0tSZDZleUNvSkRyNmdZ?oc=5",
         "source": "Cleanthinking",
@@ -90,21 +96,15 @@
         "pubDate": "2026-12-30"
       },
       {
+        "title": "Cyberangriff auf Google-KI belastet Tech-Werte an Asiens Börsen",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmhiUTM4LWRjZlhiZnRROE1saVQ4QU45LUFrNUlMRm1JZkJJalBtMkh4WEFEN1RWVno3dm1zYWVraGlaWnVLWl95VXJ2QXgyc1dEdEtNSXRVUEtmZnhTVDNzTVpfelFSNDRUMWNYeEVDQ1JNLXdZYUFPT2k3NjFLWUswZm5FVWtkVEJUOUFiTE1UaGpia2gwMlM1UXpoY0FYck5PbkpDVU1kdlE?oc=5",
+        "source": "Dosya Haber",
+        "pubDate": "2026-12-30"
+      },
+      {
         "title": "Gaspreise 2027 in Österreich: Ökonomin erwartet hohe Preise",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGhZeXlFNTlSTUpsREZjRlYybVViYjlVRXpWd0dPeHFZOVJmZy1WSW9hVm1LZ0dfQjJZbzJ0dXJlOEJfRy1PMy05X0RVNG1IamhEV0JHN3lrbERjOGhObXRxZGVfNTdVUTlkZ3VpOUhQZGhzeWQ0OTZVMjZIZk9Yb0s1MzAwMFk5dFE?oc=5",
         "source": "KOSMO | Eine starke Verbindung!",
-        "pubDate": "2026-12-30"
-      },
-      {
-        "title": "Wirtschaftsforscherin erwartet 2027 hohe Gaspreise",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQemY3SkNLMHFzTTFzRUs4c1hXbEF0Rlg4Rzc0MFdDYWhSMUdUeUo5eUhHXzJRdTE4Uy1xSDF2Nzczems4bHZHckpwbzl3WnpudkNsMFBva3FwZTN2VVl2SHNBa3lRZi00aHdwT1ZvZXBYeVA3ZjZlRS0xeTlhbTZ4ZXdsZnFpTXhiYlo3X3RSdE1oNldjZndTOEtnVXplWVk?oc=5",
-        "source": "GMX.AT",
-        "pubDate": "2026-12-30"
-      },
-      {
-        "title": "\"Mehrere Hundert Euro\" – Harte Strom-Regeln – für wen es jetzt teurer wird",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYU1TeGFyenNSVHdLeGltYzFUNDhtUWs2Z2pmYzZ3SzVueTBWMkN1eE1XWXFhMlR5TEVwVE1wQlYyQUZQQ1FOZ3dFeUJIYmp1UlhEUjYzSm1vWU5KTjdpdmJDWXdVcUxtN2lSbEUwX2FmOWF5SmtsYzNsUmt4LXJIVzNRZkcwc2dm?oc=5",
-        "source": "Heute",
         "pubDate": "2026-12-30"
       }
     ]

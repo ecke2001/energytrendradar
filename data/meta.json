@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T19:53:53.402Z",
-  "lastUpdatedFormatted": "01.01.2027, 20:53",
+  "lastUpdated": "2027-01-02T06:22:29.855Z",
+  "lastUpdatedFormatted": "02.01.2027, 07:22",
   "dataAsOf": "2027-01-01T16:30:00.000Z",
   "version": "3.0.0",
   "sources": [
@@ -20,38 +20,44 @@
   ],
   "sourceStatus": {
     "generation": {
-      "ok": true,
-      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "ok": false,
+      "lastAttempt": "2027-01-02T06:22:29.855Z",
       "lastSuccess": "2027-01-01T19:53:53.402Z",
-      "dataUntil": "2027-01-01T16:30:00.000Z"
+      "dataUntil": "2027-01-01T16:30:00.000Z",
+      "error": "timeout"
     },
     "prices": {
-      "ok": true,
-      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "ok": false,
+      "lastAttempt": "2027-01-02T06:22:29.855Z",
       "lastSuccess": "2027-01-01T19:53:53.402Z",
-      "dataUntil": "2027-01-01T19:45:00.000Z"
+      "dataUntil": "2027-01-01T19:45:00.000Z",
+      "error": "timeout"
     },
     "crossBorder": {
-      "ok": true,
-      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "ok": false,
+      "lastAttempt": "2027-01-02T06:22:29.855Z",
       "lastSuccess": "2027-01-01T19:53:53.402Z",
-      "dataUntil": "2027-01-01T16:45:00.000Z"
+      "dataUntil": "2027-01-01T16:45:00.000Z",
+      "error": "timeout"
     },
     "weeklyStats": {
       "ok": false,
-      "lastAttempt": "2027-01-01T19:53:53.402Z",
+      "lastAttempt": "2027-01-02T06:22:29.855Z",
       "lastSuccess": "2026-12-28T22:30:13.146Z",
       "dataUntil": "2026-12-26",
-      "error": "public_power ohne Zeitraum – keine Wochenstatistik möglich"
+      "error": "timeout"
     },
     "news": {
       "ok": true,
-      "lastAttempt": "2027-01-01T19:53:53.402Z",
-      "lastSuccess": "2027-01-01T19:53:53.402Z",
+      "lastAttempt": "2027-01-02T06:22:29.855Z",
+      "lastSuccess": "2027-01-02T06:22:29.855Z",
       "dataUntil": "2027-01-01"
     }
   },
   "warnings": [
-    "weeklyStats: public_power ohne Zeitraum – keine Wochenstatistik möglich – letzte gültige Daten bleiben erhalten"
+    "generation: timeout – letzte gültige Daten bleiben erhalten",
+    "prices: timeout – letzte gültige Daten bleiben erhalten",
+    "crossBorder: timeout – letzte gültige Daten bleiben erhalten",
+    "weeklyStats: timeout – letzte gültige Daten bleiben erhalten"
   ]
 }
